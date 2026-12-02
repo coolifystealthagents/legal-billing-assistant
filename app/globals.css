@@ -157,3 +157,46 @@ input,select,textarea{max-width:100%}
 /* Keep the homepage at the same native 100% scale as the internal page system. */
 .home .home-hero .hero-copy h1{font-size:clamp(3rem,5.4vw,4.9rem);max-width:14ch}
 .home .home-hero-image{min-height:0;width:100%;align-self:center}
+
+/* Homepage-only composition for the reference-led redesign. */
+.home .home-hero{grid-template-columns:minmax(0,1fr) minmax(390px,1fr);gap:clamp(2rem,4.5vw,4.5rem);min-height:min(780px,calc(100svh - var(--header-height)));padding:clamp(2.5rem,4vw,3.75rem) clamp(1rem,5vw,5rem);background:linear-gradient(90deg,var(--paper) 0 56%,var(--paper-deep) 56%)}
+.home .home-hero .hero-copy h1{font-size:clamp(3.15rem,4.7vw,4.35rem);line-height:.99;max-width:12.5ch}
+.home .hero-body{max-width:55ch;font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.5}
+.home .hero-actions{margin:1.25rem 0 1.35rem}
+.home .home-hero-image{position:relative;margin:0;aspect-ratio:1.24;max-height:520px;min-height:360px;background:var(--aubergine-dark);border:1px solid rgba(255,255,255,.3);box-shadow:16px 16px 0 rgba(180,138,69,.24)}
+.home .home-hero-image img{object-fit:cover;object-position:58% center}
+.home .hero-proof{max-width:650px}
+.home .operating-thesis{padding:clamp(3.5rem,6vw,5.5rem) clamp(1rem,7vw,7.5rem);gap:clamp(2rem,5vw,5rem)}
+.home .service-overview{padding:clamp(4rem,7vw,6.5rem) clamp(1rem,5vw,5rem)}
+.home-section-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);column-gap:clamp(2rem,5vw,5rem);align-items:end;max-width:1300px;margin:0 auto clamp(2rem,4vw,3.5rem)}
+.home-section-intro .kicker{grid-column:1;grid-row:1;margin-bottom:.65rem}
+.home-section-intro h2{grid-column:1;grid-row:2;max-width:19ch;font-size:clamp(2.5rem,4.2vw,4.4rem)}
+.home-section-intro>p:last-child{grid-column:2;grid-row:2;align-self:end;max-width:48ch;margin:0 0 .25rem;font-size:1.05rem;color:var(--muted)}
+.home .service-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:1300px;margin:auto;border:0}
+.home .service-directory>a{display:flex;min-width:0;flex-direction:column;align-items:stretch;gap:.8rem;padding:1.5rem 1.5rem 1.25rem;border:1px solid var(--rule);border-top:3px solid var(--brass);background:rgba(255,255,255,.78);transition:transform .18s,background .18s,border-color .18s}
+.home .service-directory>a:hover{padding:1.5rem 1.5rem 1.25rem;transform:translateY(-2px);background:#fff;border-color:var(--brass)}
+.home .service-directory figure{width:100%}
+.home .service-directory>a>.service-card-content{display:flex;flex:1;flex-direction:column;padding:0}
+.home .service-directory h3{font-size:clamp(1.3rem,2vw,1.85rem);line-height:1.15}
+.service-summary{max-width:56ch;margin:0;color:var(--muted);font-size:.92rem}
+.service-tasks{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .85rem;list-style:none;margin:.15rem 0 .2rem}
+.service-tasks li{position:relative;padding-left:1rem;font-size:.8rem;line-height:1.4;color:var(--ink)}
+.service-tasks li:before{content:'•';position:absolute;left:0;color:var(--aubergine);font-weight:900}
+.home .service-directory .service-card-link{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.85rem;border-top:1px solid var(--rule);font-size:.84rem;font-weight:850;color:var(--aubergine)}
+.home .workflow-section{display:block;padding:clamp(4rem,7vw,6.5rem) clamp(1rem,6vw,7rem)}
+.workflow-heading{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:clamp(2rem,5vw,5rem);align-items:end;margin-bottom:3rem}
+.workflow-heading h2{max-width:18ch;font-size:clamp(2.5rem,4vw,4.2rem)}
+.workflow-heading>p{max-width:50ch;margin:0 0 .25rem;color:#ded2dd;font-size:1.05rem}
+.workflow-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;list-style:none}
+.workflow-steps li{min-width:0;border-top:1px solid rgba(255,255,255,.38);padding:1rem 0 0}
+.workflow-steps h3{margin-bottom:.55rem;color:#fff;font-size:1.35rem}
+.workflow-steps p{max-width:30ch;margin:0;color:#ded2dd;font-size:.88rem;line-height:1.5}
+.workflow-link{margin-top:2rem}
+.home .closing{display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:clamp(2rem,6vw,6rem);align-items:center;text-align:left;padding:clamp(3.5rem,7vw,6.5rem) clamp(1rem,8vw,9rem);background:var(--aubergine)}
+.home .closing>div{max-width:900px}
+.home .closing h2{max-width:18ch;margin:0;font-size:clamp(2.7rem,4.6vw,4.8rem)}
+.home .closing p:not(.kicker){max-width:58ch;margin:1rem 0 0;color:#eee4ed}
+.home .closing>.button{white-space:nowrap}
+@media(max-width:1050px){.home .home-hero{grid-template-columns:minmax(0,1fr) minmax(340px,.95fr);gap:2.5rem}.home .home-hero .hero-copy h1{font-size:clamp(3rem,5.2vw,4rem)}.workflow-heading{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.home .home-hero{grid-template-columns:1fr;min-height:auto;padding:3rem 1.25rem 3.5rem;background:var(--paper)}.home .home-hero .hero-copy h1{font-size:clamp(3.2rem,10vw,4.5rem);max-width:12ch}.home .home-hero-image{width:100%;aspect-ratio:1.25;min-height:0;max-height:none}.home-section-intro,.workflow-heading{grid-template-columns:1fr;gap:1rem}.home-section-intro .kicker,.home-section-intro h2,.home-section-intro>p:last-child{grid-column:1;grid-row:auto}.home-section-intro>p:last-child{max-width:60ch}.home .service-directory{grid-template-columns:1fr 1fr}.workflow-steps{grid-template-columns:1fr 1fr}.home .closing{grid-template-columns:1fr;gap:1.5rem}.home .closing>.button{justify-self:start}}
+@media(max-width:560px){.home .home-hero{padding:2.5rem 1rem 3rem;gap:2rem}.home .home-hero .hero-copy h1{font-size:clamp(2.9rem,11vw,3.6rem);max-width:12ch}.home .hero-body{font-size:1rem}.home .home-hero-image{aspect-ratio:1.12;box-shadow:10px 10px 0 rgba(180,138,69,.24)}.home .operating-thesis{padding:3rem 1rem;gap:1.25rem}.home .service-overview{padding:3.5rem 1rem}.home-section-intro h2,.workflow-heading h2{font-size:2.45rem}.home-section-intro{margin-bottom:2rem}.home .service-directory{grid-template-columns:1fr;gap:.8rem}.home .service-directory>a{padding:1.2rem}.home .service-directory>a:hover{padding:1.2rem}.home .service-directory h3{font-size:1.4rem}.service-tasks{gap:.35rem .5rem}.service-tasks li{font-size:.76rem}.home .workflow-section{padding:3.5rem 1rem}.workflow-heading{margin-bottom:2rem}.workflow-steps{grid-template-columns:1fr;gap:1.25rem}.workflow-steps li{padding-top:.85rem}.workflow-steps h3{margin:.1rem 0 .3rem}.home .closing{padding:3.5rem 1.25rem}.home .closing h2{font-size:2.6rem}.home .closing>.button{white-space:normal}}
