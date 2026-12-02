@@ -69,12 +69,14 @@ assert.ok(!read('app/contact-us/page.tsx').includes('go.oncehub.com'), 'OnceHub 
 
 mustContain('components/LeadForm.tsx', [
   "fetch('/api/submit-lead'",
-  "window.acrTracker?.trackLead",
+  '<form className="lead-form" onSubmit={submit}',
+  '/* ACR captures the native submit event once. */',
   "router.push('/thank-you')",
   'name="first_name"', 'name="last_name"', 'name="email"', 'name="phone_country"',
   'name="phone"', 'name="company"', 'name="company_website"', 'name="company_size"',
   'name="positions_to_fill"', 'name="referral_source"', 'name="message"', 'name="website_url"',
 ]);
+assert.ok(!read('components/LeadForm.tsx').includes('window.acrTracker?.trackLead'), 'lead delivery must remain owned by the native ACR submit capture');
 mustContain('app/thank-you/page.tsx', ['https://go.oncehub.com/StealthAgentsTeam']);
 mustContain('app/thanks-whats-next/page.tsx', ['You are booked']);
 
