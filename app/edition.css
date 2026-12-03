@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("/fonts/source-sans-3/latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 body[data-edition="legalbillingassistant"] {
   --brand: #612c39;
   --paper: #f8f3e9;
@@ -6,7 +13,7 @@ body[data-edition="legalbillingassistant"] {
   --foot: #39202b;
   --edge: #d2ab72;
   --corner: 0px;
-  --headline: Georgia, serif;
+  --headline: "Source Sans 3", Arial, sans-serif;
 }
 body[data-edition] {
   --primary: var(--brand) !important;
@@ -87,3 +94,23 @@ body[data-edition] .art-photo figcaption svg{width:16px;height:16px;vertical-ali
 
 body[data-edition]{--secondary:var(--wash)!important;--accent:var(--edge)!important}
 body[data-edition] main .service-card-grid {gap:0;border-top:3px double #78545b}body[data-edition] main .service-card-grid>a {border:1px solid #cdbbaa;border-radius:0;padding:clamp(14px,2vw,28px);background:#fbf8f0}body[data-edition] main .service-system, body[data-edition] main .operating-thesis {border-bottom:3px double #b59e89}body[data-edition] main .service-context, body[data-edition] main .review-docket {background:#38232e;color:#faf3e7}
+
+/* Use the editorial typeface throughout shared navigation and page content. */
+body[data-edition] {
+  --display: var(--headline) !important;
+  --body: var(--headline) !important;
+  font-family: var(--headline);
+}
+body[data-edition] :is(h1,h2,h3,h4,h5,h6,p,a,li,dt,dd,blockquote,figcaption,
+  label,input,button,select,textarea,summary,small,th,td,strong,em,nav span,
+  header span,footer span,.eyebrow,.kicker) {
+  font-family: var(--headline) !important;
+}
+body[data-edition] main[data-work-design] > .art-hero h1 {
+  font-weight: 600;
+  letter-spacing: -.041em;
+}
+body[data-edition] main[data-work-design] .art-copy h1 em {
+  font-style: normal;
+  font-weight: inherit;
+}
