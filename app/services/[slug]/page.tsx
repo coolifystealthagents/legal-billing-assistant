@@ -38,7 +38,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     { label: 'Return a reviewable handoff', text: `Deliver the ${detail.outputs[0].toLowerCase()} with the ${detail.outputs[1].toLowerCase()} and keep final acceptance with the authorized owner.` },
   ];
 
-  return <main id="main-content" tabIndex={-1} className={`service-detail service-${detail.variant}`}>
+  return <main data-service-guide="" id="main-content" tabIndex={-1} className={`service-detail service-${detail.variant}`}>
     <section className="page-opening service-opening"><div><p className="kicker">Legal billing service</p><h1>{service.name}</h1><p>{service.short} The role prepares a traceable operating record while attorneys and authorized firm leaders retain every professional, financial, and client decision.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Discuss this support lane</Link><a className="text-link" href="#scope">Review the full scope</a></div></div><figure className="editorial-hero-image service-hero-image"><Image src={image.src} alt={image.alt} fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure></section>
       <ServiceExample slug={slug} />
 

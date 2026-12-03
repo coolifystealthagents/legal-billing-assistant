@@ -37,6 +37,6 @@ export function HomePage() {
 
     <section className="section journal"><div className="section-heading"><p className="kicker">Legal billing field notes</p><h2>Guidance for better handoffs.</h2><Link className="text-link" href="/blog">View all practical guides</Link></div><div className="editorial-row">{blogPosts.slice(0, 3).map((post) => <Link href={`/blog/${post.slug}`} key={post.slug}>{post.thumbnail && <figure><Image src={post.thumbnail} alt={`Editorial illustration for ${post.title}`} width={800} height={450} sizes="(max-width: 820px) 100vw, 33vw" /></figure>}<div><p>{post.category} · {post.readTime}</p><h3>{post.title}</h3><span>Read the guide</span></div></Link>)}</div></section>
 
-    <section className="closing"><div><p className="kicker">Start with one controlled workflow</p><h2>Bring the billing queue that consumes the most review time.</h2><p>We will help define the support lane, evidence standard, owner gate, and candidate profile.</p></div><Link className="button light" href="/contact-us">Book a free consultation</Link></section>
+    <section className="closing"><div><p className="kicker">Start with one controlled workflow</p><h2>Bring the billing queue that consumes the most review time.</h2><p>We will help define the support lane, evidence standard, person who signs off, and candidate profile.</p></div><Link className="button light" href="/contact-us">Book a free consultation</Link></section>
   </main>;
 }

@@ -63,7 +63,12 @@ export default function ServicesPage() {
       <div><p>The site uses the Legal Electronic Data Exchange Standard as a public reference for electronic billing structure. Client instructions, firm policy, professional duties, and authorized human review still govern each matter.</p><a className="text-link" href="https://ledes.org/" rel="noopener noreferrer">Review the LEDES reference</a></div>
     </section>
 
-    <section className="section decision-guide"><div><p className="kicker">Decision support</p><h2>Choose by workflow, not by a generic title.</h2><p>Match the service to the point where records stop being review ready. Keep related queues separate until the first handoff is stable.</p></div><dl><div><dt>Time entry review support</dt><dd>For missing fields, narrative checks, and correction queues before prebill.</dd></div><div><dt>Prebill preparation</dt><dd>For versioned packets, requested edits, and visible unresolved items.</dd></div><div><dt>E-billing support</dt><dd>For submission evidence, portal status, and exact rejection records.</dd></div><div><dt>Matter record upkeep</dt><dd>For approved billing fields, guideline sources, and conflicting instructions.</dd></div><div><dt>Invoice follow up coordination</dt><dd>For approved routine communication, response records, and escalation.</dd></div><div><dt>Billing reporting support</dt><dd>For source-linked operating views with definitions and limitations.</dd></div></dl></section>
+    <section className="section decision-guide">
+      <div><p className="kicker">Before and after submission</p><h2>Where did the bill stop?</h2><p>A missing matter number, a draft awaiting a partner and a rejected submission each need a different next step.</p></div>
+      <dl><div><dt>The time entry is incomplete</dt><dd>A time-entry assistant flags the missing matter number or unclear narrative and returns it to the timekeeper for correction.</dd></div>
+      <div><dt>The entries are ready, but the bill is still a draft</dt><dd>A prebill assistant assembles the draft, tracks the partner’s edits and keeps the approved version ready for submission.</dd></div>
+      <div><dt>The client’s portal rejected the bill</dt><dd>An e-billing assistant records the rejection code, identifies the affected line and prepares the correction for the firm to approve.</dd></div></dl>
+    </section>
 
     <section className="service-faq services-index-faq"><div><p className="kicker">Service planning questions</p><h2>Decide what to delegate before deciding how much.</h2></div><div>{serviceQuestions.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div></section>
 
