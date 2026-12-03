@@ -19,3 +19,9 @@ main .work-sample h2,main .scope-index h2 {font-family:inherit;color:var(--ink);
 .work-sample .aging dl>div{grid-template-columns:85px 1fr}
 .work-sample .aging dd{display:flex;align-items:center;justify-content:space-between;gap:4px;background:transparent;overflow:visible}
 .work-sample .aging dd span{flex:none}.work-sample .aging dd i{border-radius:3px}
+main.home[data-work-design] .home-hero .hero-copy h1 {
+  font-size: clamp(2.1rem, 4.1vw, 3.6rem);
+  line-height: 1.08;
+  max-width: 23ch;
+  text-wrap: balance;
+}
