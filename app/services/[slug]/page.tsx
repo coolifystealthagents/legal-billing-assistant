@@ -1,3 +1,4 @@
+import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -39,6 +40,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
   return <main id="main-content" tabIndex={-1} className={`service-detail service-${detail.variant}`}>
     <section className="page-opening service-opening"><div><p className="kicker">Legal billing service</p><h1>{service.name}</h1><p>{service.short} The role prepares a traceable operating record while attorneys and authorized firm leaders retain every professional, financial, and client decision.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Discuss this support lane</Link><a className="text-link" href="#scope">Review the full scope</a></div></div><figure className="editorial-hero-image service-hero-image"><Image src={image.src} alt={image.alt} fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure></section>
+      <ServiceExample slug={slug} />
 
     <section className="service-audience"><div><p className="kicker">Who this support is for</p><h2>A clear queue, a known source, and an available reviewer.</h2></div><div><p>{detail.audience}</p><h3>The operating problem</h3><p>{detail.problem}</p><p className="boundary-note"><strong>Authority stays visible:</strong> preparation may move forward under documented rules. Interpretation, approval, commitments, and exceptions return to the firm.</p></div></section>
 

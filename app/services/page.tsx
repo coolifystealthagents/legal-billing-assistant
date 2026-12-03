@@ -1,5 +1,5 @@
 
-import { WorkSample } from '@/components/WorkSample';
+import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -39,7 +39,7 @@ export default function ServicesPage() {
         <Image src="/brand-studio/services.webp" alt="A clerk reviewing a paper billing folio" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
       </figure>
     </section>
-    <WorkSample directory />
+    <ServiceCatalog directory notes={Object.fromEntries(site.services.map(s => [s.slug, s.tasks.join(" · ")]))} />
 
     <section id="service-system" className="service-system section">
       <header><p className="kicker">How the support system works</p><h2>One visible path from source record to owner review.</h2><p>The operating model is intentionally conservative. It reduces search and reconstruction without asking support staff to interpret legal work, approve financial changes, or make client commitments.</p></header>
@@ -51,10 +51,7 @@ export default function ServicesPage() {
       <div><p>A dependable role names the queue, approved sources, preparation rules, accepted output, accountable reviewer, and stop conditions. Without that structure, routine work moves through inboxes and memory while exceptions become difficult to reconstruct.</p><p>These six service lanes describe distinct operating purposes. They can connect, but each keeps its own inputs, evidence, reviewer, and completion standard.</p></div>
     </section>
 
-    <section className="service-index">
-      <div className="section-heading"><div><p className="kicker">Complete service collection</p><h2>Choose the lane that matches the bottleneck.</h2></div><p>Each destination is a full service manual with audience, problem, inputs, scope, workflow, deliverables, owner boundaries, controls, starting scenarios, questions, and related services.</p></div>
-      <div className="service-card-grid">{site.services.map((service) => { const image = serviceImages[service.slug]; return <Link href={`/services/${service.slug}`} key={service.slug}><figure><Image src={image.src} alt={image.alt} fill sizes="(max-width: 620px) 100vw, (max-width: 1050px) 50vw, 33vw" /></figure><div><p>{service.tasks.join(' · ')}</p><h2>{service.name}</h2><p>{service.short}</p><span>Review the complete scope</span></div></Link>; })}</div>
-    </section>
+
 
     <section className="service-operating-guide section">
       <div><p className="kicker">Operational guidance</p><h2>Start with evidence that a reviewer can inspect.</h2><p>A role brief should be usable during real work. It should state what enters, what may be prepared, what must pause, what complete means, and who accepts the result.</p></div>

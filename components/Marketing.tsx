@@ -1,3 +1,4 @@
+import { ServiceCatalog, SelectionGuide } from '@/components/ServiceCatalog';
 
 import { WorkSample } from '@/components/WorkSample';
 import Image from 'next/image';
@@ -5,21 +6,6 @@ import Link from 'next/link';
 import { site } from '@/lib/site';
 import { blogPosts } from '@/lib/content';
 import { editorialAssets, serviceImages } from '@/lib/editorial-assets';
-
-function ServiceDirectory() {
-  return <div className="service-directory">{site.services.map((service) => {
-    const image = serviceImages[service.slug];
-    return <Link href={`/services/${service.slug}`} key={service.slug}>
-      <figure><Image src={image.src} alt={image.alt} fill sizes="(max-width: 820px) 100vw, 50vw" /></figure>
-      <div className="service-card-content">
-        <div className="service-card-heading"><h3>{service.name}</h3></div>
-        <p className="service-summary">{service.short}</p>
-        <ul className="service-tasks">{service.tasks.map((task) => <li key={task}>{task}</li>)}</ul>
-        <span className="service-card-link">View service scope <span aria-hidden="true">↗</span></span>
-      </div>
-    </Link>;
-  })}</div>;
-}
 
 export function HomePage() {
   return <main data-work-design="legalbillingassistant" id="main-content" tabIndex={-1} className="home">
@@ -33,10 +19,8 @@ export function HomePage() {
 
     <section className="operating-thesis"><p>Billing support should make the next decision easier to inspect.</p><div><h2>Capacity with a visible boundary.</h2><p>A useful assistant does not make disputed, legal, or financial decisions. The assistant keeps approved preparation moving, records what was checked, and routes uncertainty to the person who owns it.</p></div></section>
 
-    <section className="service-overview section">
-      <header className="home-section-intro"><p className="kicker">Focused service lanes</p><h2>Choose the billing work your team is ready to delegate.</h2><p>Start with a defined queue, written guidance, and a named reviewer. Each lane links to its task scope and handoff details.</p></header>
-      <ServiceDirectory />
-    </section>
+    <ServiceCatalog />
+    <SelectionGuide />
 
     <section className="review-docket workflow-section section-dark">
       <header className="workflow-heading"><div><p className="kicker">A reviewable workflow</p><h2>Move each billing queue from intake to a clear handoff.</h2></div><p>Preparation follows the firm’s written guidance. A named attorney or authorized firm leader owns questions, approvals, and client commitments.</p></header>
