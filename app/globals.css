@@ -54,7 +54,7 @@
 .editorial-grid{align-items:stretch}
 .editorial-card{min-width:0;height:100%}
 .editorial-card figure{aspect-ratio:16/9;flex:0 0 auto}
-.editorial-card figure img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#f8f3e9}
+.editorial-card figure img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:#f8f3e9}
 .editorial-card>div{gap:.55rem;padding:1.25rem}
 .editorial-card h2{font-size:clamp(1.25rem,1.7vw,1.55rem);line-height:1.25;overflow-wrap:anywhere}
 .editorial-card>div>p{margin:0}
