@@ -1,3 +1,5 @@
+
+import { WorkSample } from '@/components/WorkSample';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -25,7 +27,7 @@ const serviceQuestions = [
 ];
 
 export default function ServicesPage() {
-  return <main id="main-content" tabIndex={-1} className="services-page">
+  return <main data-work-design="legalbillingassistant" id="main-content" tabIndex={-1} className="services-page">
     <section className="page-opening services-opening">
       <div>
         <p className="kicker">Legal billing support system</p>
@@ -35,6 +37,7 @@ export default function ServicesPage() {
       </div>
       <figure className="editorial-hero-image"><Image src={editorialAssets.servicesHero} alt="Six organized workflow packets leading to one legal billing review tray" fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure>
     </section>
+    <WorkSample directory />
 
     <section id="service-system" className="service-system section">
       <header><p className="kicker">How the support system works</p><h2>One visible path from source record to owner review.</h2><p>The operating model is intentionally conservative. It reduces search and reconstruction without asking support staff to interpret legal work, approve financial changes, or make client commitments.</p></header>

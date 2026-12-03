@@ -1,3 +1,5 @@
+
+import { WorkSample } from '@/components/WorkSample';
 import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
@@ -20,11 +22,12 @@ function ServiceDirectory() {
 }
 
 export function HomePage() {
-  return <main id="main-content" tabIndex={-1} className="home">
+  return <main data-work-design="legalbillingassistant" id="main-content" tabIndex={-1} className="home">
     <section className="home-hero">
       <div className="hero-copy"><p className="kicker">Legal billing operations support</p><h1>Move billing work forward without moving approval away.</h1><p className="hero-body">Specialist remote assistants prepare time records, prebills, e-billing evidence, matter data, and follow-up queues. Your firm keeps legal interpretation, financial approval, client commitments, and professional judgment.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Plan a legal billing role</Link><Link className="text-link" href="/services">Review service scopes</Link></div><dl className="hero-proof"><div><dt>Work lane</dt><dd>Documented preparation</dd></div><div><dt>Control</dt><dd>Named firm reviewer</dd></div><div><dt>Exception</dt><dd>Visible escalation</dd></div></dl></div>
       <figure className="editorial-hero-image home-hero-image"><Image src={editorialAssets.homeHero} alt="Legal billing records arranged for review beside a brass balance and source folders" fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure>
     </section>
+    <WorkSample />
 
     <section className="operating-thesis"><p>Billing support should make the next decision easier to inspect.</p><div><h2>Capacity with a visible boundary.</h2><p>A useful assistant does not make disputed, legal, or financial decisions. The assistant keeps approved preparation moving, records what was checked, and routes uncertainty to the person who owns it.</p></div></section>
 
