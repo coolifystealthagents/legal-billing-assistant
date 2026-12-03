@@ -28,14 +28,16 @@ const serviceQuestions = [
 
 export default function ServicesPage() {
   return <main data-work-design="legalbillingassistant" id="main-content" tabIndex={-1} className="services-page">
-    <section className="page-opening services-opening">
-      <div>
+    <section className="art-hero">
+      <div className="art-copy">
         <p className="kicker">Legal billing support system</p>
         <h1>Prepare the record. Preserve the decision.</h1>
         <p>Legal billing support works when routine preparation is separated from professional and financial authority. The assistant makes source records, checks, exceptions, and next actions easier to review. Your firm decides what the evidence means and what happens next.</p>
         <div className="hero-actions"><Link className="button primary" href="/contact-us">Map your first workflow</Link><a className="text-link" href="#service-system">See how the system works</a></div>
       </div>
-      <figure className="editorial-hero-image"><Image src={editorialAssets.servicesHero} alt="Six organized workflow packets leading to one legal billing review tray" fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure>
+      <figure className="art-photo">
+        <Image src="/brand-studio/services.webp" alt="A clerk reviewing a paper billing folio" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
+      </figure>
     </section>
     <WorkSample directory />
 

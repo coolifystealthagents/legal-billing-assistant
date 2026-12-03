@@ -23,9 +23,11 @@ function ServiceDirectory() {
 
 export function HomePage() {
   return <main data-work-design="legalbillingassistant" id="main-content" tabIndex={-1} className="home">
-    <section className="home-hero">
-      <div className="hero-copy"><p className="kicker">Legal billing operations support</p><h1>Move billing work forward without moving approval away.</h1><p className="hero-body">Specialist remote assistants prepare time records, prebills, e-billing evidence, matter data, and follow-up queues. Your firm keeps legal interpretation, financial approval, client commitments, and professional judgment.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Plan a legal billing role</Link><Link className="text-link" href="/services">Review service scopes</Link></div><dl className="hero-proof"><div><dt>Work lane</dt><dd>Documented preparation</dd></div><div><dt>Control</dt><dd>Named firm reviewer</dd></div><div><dt>Exception</dt><dd>Visible escalation</dd></div></dl></div>
-      <figure className="editorial-hero-image home-hero-image"><Image src={editorialAssets.homeHero} alt="Legal billing records arranged for review beside a brass balance and source folders" fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure>
+    <section className="art-hero">
+      <div className="art-copy"><p className="kicker">Legal billing operations support</p><h1>Move billing work forward without moving approval away.</h1><p className="hero-body">Specialist remote assistants prepare time records, prebills, e-billing evidence, matter data, and follow-up queues. Your firm keeps legal interpretation, financial approval, client commitments, and professional judgment.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Plan a legal billing role</Link><Link className="text-link" href="/services">Review service scopes</Link></div><dl className="hero-proof"><div><dt>Work lane</dt><dd>Documented preparation</dd></div><div><dt>Control</dt><dd>Named firm reviewer</dd></div><div><dt>Exception</dt><dd>Visible escalation</dd></div></dl></div>
+      <figure className="art-photo">
+        <Image src="/brand-studio/cover.webp" alt="Leather legal folios and a brass clip on a walnut desk" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
+      </figure>
     </section>
     <WorkSample />
 

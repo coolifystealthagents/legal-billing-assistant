@@ -4,6 +4,7 @@ import { Header, Footer } from '@/components/SiteChrome';
 import { site } from '@/lib/site';
 import './globals.css';
 import './work-sample.css';
+import './edition.css';
 
 import "./site-chrome-fixes.css";
 
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en" data-design={site.design}><body style={{ '--primary': site.primary, '--secondary': site.secondary, '--accent': site.accent, '--canvas': site.canvas, '--ink': site.ink, '--display': site.displayFont, '--body': site.bodyFont } as React.CSSProperties}>
+  return <html lang="en" data-design={site.design}><body data-edition="legalbillingassistant" style={{ '--primary': site.primary, '--secondary': site.secondary, '--accent': site.accent, '--canvas': site.canvas, '--ink': site.ink, '--display': site.displayFont, '--body': site.bodyFont } as React.CSSProperties}>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <Header />
     <div>{children}</div>
