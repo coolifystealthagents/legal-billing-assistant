@@ -1,3 +1,4 @@
+import { PublishedServiceDirectory } from "./published-service-catalog";
 
 import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
@@ -73,5 +74,7 @@ export default function ServicesPage() {
     <section className="service-faq services-index-faq"><div><p className="kicker">Service planning questions</p><h2>Decide what to delegate before deciding how much.</h2></div><div>{serviceQuestions.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div></section>
 
     <section className="closing"><p className="kicker">A controlled first step</p><h2>Define one lane before expanding the role.</h2><p>Bring the source records, current owner, common exceptions, and desired review output. The first conversation can turn them into a bounded starting brief.</p><Link className="button light" href="/contact-us">Plan a free consultation</Link></section>
-  </main>;
+
+      <PublishedServiceDirectory />
+</main>;
 }

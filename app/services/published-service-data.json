@@ -1,0 +1,1010 @@
+{
+  "prebill-preparation": {
+    "title": "Prebill Preparation Virtual Assistant for Law Firms",
+    "group": "prepare",
+    "existing": true,
+    "example": "A timekeeper clarifies a narrative after partner review began. The desk links the corrected entry and flags the affected line for reapproval.",
+    "intro": "This workflow starts with the time or expense record, matter reference and reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Time entry review before prebill",
+        "description": "Confirm the time or expense record, matter reference and reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Narrative cleanup and flagging of write-off candidates",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Prebill packet assembly for attorney approval",
+        "description": "Prepare the completed handoff and any unresolved items together. A prebill packet indexed by matter, draft version and partner review status."
+      }
+    ],
+    "deliverable": "A prebill packet indexed by matter, draft version and partner review status.",
+    "photo": "/service-catalog/prebill-preparation.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for prebill Preparation Virtual Assistant for Law Firms?",
+        "answer": "A prebill packet indexed by matter, draft version and partner review status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "e-billing-support": {
+    "title": "E-Billing Support for Law Firms",
+    "group": "submit",
+    "existing": true,
+    "example": "The client portal accepts a batch but fails one matter file. The desk logs the returned status and routes the corrective action.",
+    "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Client E-Billing System Submission",
+        "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Invoice Acceptance Tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Rejection Resolution and Resubmission",
+        "description": "Prepare the completed handoff and any unresolved items together. An e-billing submission register with receipts, rejections and authorized resubmissions."
+      }
+    ],
+    "deliverable": "An e-billing submission register with receipts, rejections and authorized resubmissions.",
+    "photo": "/service-catalog/e-billing-support.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for e-Billing Support for Law Firms?",
+        "answer": "An e-billing submission register with receipts, rejections and authorized resubmissions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "matter-record-upkeep": {
+    "title": "Outsourced Matter Opening and Billing Setup Support for Law Firms",
+    "group": "prepare",
+    "existing": true,
+    "example": "A new matter has a signed engagement but the payer entity differs from the CRM contact. The billing coordinator asks the responsible partner to confirm billing setup.",
+    "intro": "This workflow starts with the time or expense record, matter reference and reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Intake Data Capture and Conflict-Check Handoff Prep",
+        "description": "Confirm the time or expense record, matter reference and reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Billing Terms, Rates and Client Record Setup",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "New-Matter Checklist QA and Attorney Sign-Off Routing",
+        "description": "Prepare the completed handoff and any unresolved items together. A matter-opening packet with approved billing arrangements and missing codes."
+      }
+    ],
+    "deliverable": "A matter-opening packet with approved billing arrangements and missing codes.",
+    "photo": "/service-catalog/matter-record-upkeep.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Matter Opening and Billing Setup Support for Law Firms?",
+        "answer": "A matter-opening packet with approved billing arrangements and missing codes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "invoice-rejection-tracking": {
+    "title": "E-Billing Rejection Tracking and Resubmission",
+    "group": "submit",
+    "existing": false,
+    "example": "A portal reports an invalid timekeeper code. The desk checks the approved list and keeps the corrected invoice in review until authorized.",
+    "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Rejection tracking",
+        "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "E-billing friction",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "What the team can own",
+        "description": "Prepare the completed handoff and any unresolved items together. An invoice rejection tracker with portal codes and approved corrections."
+      }
+    ],
+    "deliverable": "An invoice rejection tracker with portal codes and approved corrections.",
+    "photo": "/service-catalog/invoice-rejection-tracking.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for e-Billing Rejection Tracking and Resubmission?",
+        "answer": "An invoice rejection tracker with portal codes and approved corrections."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "invoice-follow-up": {
+    "title": "Invoice Follow-Up and Receivables Support for Law Firms",
+    "group": "collections",
+    "existing": true,
+    "example": "A client disputes one line on an otherwise unpaid invoice. The billing team separates that status so the collector does not send an incorrect reminder.",
+    "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Outstanding invoice status tracking",
+        "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Client payment reminder drafting and scheduling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Aging reporting and escalation notes",
+        "description": "Prepare the completed handoff and any unresolved items together. A receivables follow-up list with dispute flags and approval history."
+      }
+    ],
+    "deliverable": "A receivables follow-up list with dispute flags and approval history.",
+    "photo": "/service-catalog/invoice-follow-up.jpg",
+    "alt": "Receiving the first work item of a shift",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for invoice Follow-Up and Receivables Support for Law Firms?",
+        "answer": "A receivables follow-up list with dispute flags and approval history."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-invoice-follow-up-virtual-assistant": {
+    "title": "Legal Invoice Follow-Up Support for Past-Due Client Balances",
+    "group": "collections",
+    "existing": false,
+    "example": "A client requests a revised account statement after receiving a reminder. The desk pulls the approved data and leaves settlement requests with the owner.",
+    "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Aging Review and Follow-Up Prioritization",
+        "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Client Outreach and Contact Logging",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Promised-Payment Tracking and Attorney Escalation Notes",
+        "description": "Prepare the completed handoff and any unresolved items together. A dated past-due communication queue with approved templates and response notes."
+      }
+    ],
+    "deliverable": "A dated past-due communication queue with approved templates and response notes.",
+    "photo": "/service-catalog/legal-invoice-follow-up-virtual-assistant.jpg",
+    "alt": "Following up on one missing piece",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Invoice Follow-Up Support for Past-Due Client Balances?",
+        "answer": "A dated past-due communication queue with approved templates and response notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "billing-reporting-support": {
+    "title": "Billing Reporting and Month-End Packet Support",
+    "group": "control",
+    "existing": true,
+    "example": "An adjustment posts after month-end but references an earlier invoice. The controller reviews the documented timing before it appears in the reporting pack.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Limited visibility",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "How can virtual legal assistants help with legal billing & bookkeeping support?",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "How Can My Law Firm Outsource Billing and Bookkeeping Support?",
+        "description": "Prepare the completed handoff and any unresolved items together. A month-end legal billing report with matter totals and unresolved reconciling items."
+      }
+    ],
+    "deliverable": "A month-end legal billing report with matter totals and unresolved reconciling items.",
+    "photo": "/service-catalog/billing-reporting-support.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for billing Reporting and Month-End Packet Support?",
+        "answer": "A month-end legal billing report with matter totals and unresolved reconciling items."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-dispute-management-service": {
+    "title": "Legal Billing Dispute Support: Case Logs & Correspondence Records",
+    "group": "collections",
+    "existing": false,
+    "example": "A client challenges which outside cost was authorized. The assistant retrieves the approval and routes it to the matter owner.",
+    "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Dispute Intake & Case Log Setup",
+        "description": "how each client or payer billing dispute is logged with matter, invoice, line-item, dispute reason, and status fields. Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Correspondence Record Upkeep",
+        "description": "how emails, call notes, and written responses are organized and linked to the disputed invoice for attorney review. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Resolution Tracking & Reporting",
+        "description": "how open, escalated, and closed disputes are summarized for billing attorneys and finance leads. Prepare the completed handoff and any unresolved items together. A billing dispute case log with correspondence and matter evidence."
+      }
+    ],
+    "deliverable": "A billing dispute case log with correspondence and matter evidence.",
+    "photo": "/service-catalog/legal-billing-dispute-management-service.jpg",
+    "alt": "A detail of the actual tools in use",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Billing Dispute Support: Case Logs & Correspondence Records?",
+        "answer": "A billing dispute case log with correspondence and matter evidence."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-payment-tracking-virtual-assistant": {
+    "title": "Legal Payment Tracking Virtual Assistant Support",
+    "group": "collections",
+    "existing": false,
+    "example": "A client pays one transfer against two matters. The desk captures the allocation evidence for accounting before changing the ledger.",
+    "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Payment Posting and Invoice Matching",
+        "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Open Invoice and Balance Tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Payment Status Reporting for Attorney Review",
+        "description": "Prepare the completed handoff and any unresolved items together. A legal payment register with invoice, remittance and posting status."
+      }
+    ],
+    "deliverable": "A legal payment register with invoice, remittance and posting status.",
+    "photo": "/service-catalog/legal-payment-tracking-virtual-assistant.jpg",
+    "alt": "A quiet moment immediately after the task",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Payment Tracking Virtual Assistant Support?",
+        "answer": "A legal payment register with invoice, remittance and posting status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-legal-billing-data-reconciliation-services": {
+    "title": "Legal Billing Data Reconciliation Support for Law Firms",
+    "group": "control",
+    "existing": false,
+    "example": "The time system and billing export disagree on one timekeeper's total. The desk preserves both snapshots and assigns the difference for review.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Source-to-ledger entry reconciliation",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Matter and client record variance review",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reconciliation exception reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A source reconciliation workbook with matter, time, cost and invoice differences."
+      }
+    ],
+    "deliverable": "A source reconciliation workbook with matter, time, cost and invoice differences.",
+    "photo": "/service-catalog/outsourced-legal-billing-data-reconciliation-services.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Billing Data Reconciliation Support for Law Firms?",
+        "answer": "A source reconciliation workbook with matter, time, cost and invoice differences."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-compliance-audit-service": {
+    "title": "Legal Billing Compliance Audit & Corrective Action Plan Support",
+    "group": "control",
+    "existing": false,
+    "example": "Two invoices apply different client guideline versions. The assistant identifies which version is documented while counsel decides appropriate corrective action.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Billing Guideline & E-Billing Rule Review",
+        "description": "checking time entries, invoices and matter records against client billing guidelines and e-billing requirements. Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Audit Findings Report",
+        "description": "documenting rejected-invoice patterns, task code and format errors, and guideline deviations. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Corrective Action Plan & Workflow Handoff",
+        "description": "assigning fixes for prebill review, e-billing submission and matter record upkeep to the billing support team. Prepare the completed handoff and any unresolved items together. A billing audit evidence index and tracked corrective actions."
+      }
+    ],
+    "deliverable": "A billing audit evidence index and tracked corrective actions.",
+    "photo": "/service-catalog/legal-billing-compliance-audit-service.jpg",
+    "alt": "Finishing the last open item before leaving",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Billing Compliance Audit & Corrective Action Plan Support?",
+        "answer": "A billing audit evidence index and tracked corrective actions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-third-party-vendor-liaison": {
+    "title": "Legal Billing Third-Party Vendor Liaison Support",
+    "group": "submit",
+    "existing": false,
+    "example": "The e-billing vendor requests restricted client records. The liaison routes the request to the appropriate security and billing owners before sharing anything.",
+    "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Vendor Coordination Scope and Handoffs",
+        "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Billing Question Tracking and Resolution Log",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Review-Ready Status Updates for Attorneys and Billing Staff",
+        "description": "Prepare the completed handoff and any unresolved items together. A third-party support tracker with portal case IDs and agreed next actions."
+      }
+    ],
+    "deliverable": "A third-party support tracker with portal case IDs and agreed next actions.",
+    "photo": "/service-catalog/legal-billing-third-party-vendor-liaison.jpg",
+    "alt": "An informal walk-through in the working space",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Billing Third-Party Vendor Liaison Support?",
+        "answer": "A third-party support tracker with portal case IDs and agreed next actions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-budget-tracking": {
+    "title": "Legal Budget Tracking and Billing Variance Support",
+    "group": "control",
+    "existing": false,
+    "example": "A phase budget appears over even though the latest invoice includes a reimbursable pass-through. The desk records both figures for the matter lead.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Budget Setup and Matter Record Alignment",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Ongoing Billed-vs-Budget Monitoring",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Variance Flagging and Reporting Support",
+        "description": "Prepare the completed handoff and any unresolved items together. A billing budget variance worksheet showing estimate sources and owner explanations."
+      }
+    ],
+    "deliverable": "A billing budget variance worksheet showing estimate sources and owner explanations.",
+    "photo": "/service-catalog/legal-billing-budget-tracking.jpg",
+    "alt": "Sorting completed and outstanding work",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Budget Tracking and Billing Variance Support?",
+        "answer": "A billing budget variance worksheet showing estimate sources and owner explanations."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-data-migration-service": {
+    "title": "Legal Billing Data Migration Planning and Validation Support",
+    "group": "control",
+    "existing": false,
+    "example": "A legacy export uses a matter code on more than one client account. The team raises the collision before importing it into the new system.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Migration Plan and Field Mapping for Billing and Matter Records",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Data Cleanup and De-Duplication Review",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Post-Migration Validation Reports and Discrepancy Resolution",
+        "description": "Prepare the completed handoff and any unresolved items together. A billing data migration map with candidate, matter and transaction reconciliation."
+      }
+    ],
+    "deliverable": "A billing data migration map with candidate, matter and transaction reconciliation.",
+    "photo": "/service-catalog/legal-billing-data-migration-service.jpg",
+    "alt": "A brief question between two colleagues",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Billing Data Migration Planning and Validation Support?",
+        "answer": "A billing data migration map with candidate, matter and transaction reconciliation."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-capacity-management": {
+    "title": "Billing Capacity Support for Small Law Firms",
+    "group": "control",
+    "existing": false,
+    "example": "A partner absence coincides with a submission deadline. The desk identifies the authorized backup and flags the approval dependency.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Time Entry and Prebill Backlog Review",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Billing Workload Delegation Plan",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Recurring Billing Cycle Support",
+        "description": "Prepare the completed handoff and any unresolved items together. A billing queue capacity view and reviewer coverage schedule."
+      }
+    ],
+    "deliverable": "A billing queue capacity view and reviewer coverage schedule.",
+    "photo": "/service-catalog/legal-billing-capacity-management.jpg",
+    "alt": "A check before sending something out",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for billing Capacity Support for Small Law Firms?",
+        "answer": "A billing queue capacity view and reviewer coverage schedule."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-report-customization-services": {
+    "title": "Custom Legal Billing Report Template Setup",
+    "group": "control",
+    "existing": false,
+    "example": "A report viewer asks whether totals include nonbillable entries. The assistant documents the requested definition and gets it confirmed before publishing.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Report Requirements Intake and Metric Selection",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Matter-Level Data Population and Validation",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Template Formatting and Delivery Handoff",
+        "description": "Prepare the completed handoff and any unresolved items together. A custom reporting template with source fields, definitions and a sample reconciliation."
+      }
+    ],
+    "deliverable": "A custom reporting template with source fields, definitions and a sample reconciliation.",
+    "photo": "/service-catalog/legal-billing-report-customization-services.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for custom Legal Billing Report Template Setup?",
+        "answer": "A custom reporting template with source fields, definitions and a sample reconciliation."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "invoice-finalization-and-distribution": {
+    "title": "Invoice Finalization & Distribution Support",
+    "group": "submit",
+    "existing": false,
+    "example": "The billing contact in the portal differs from the engagement file. The coordinator holds that delivery until the matter owner confirms the destination.",
+    "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Invoice Finalization Steps",
+        "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Multi-Format Delivery",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Client Submission Tracking",
+        "description": "Prepare the completed handoff and any unresolved items together. An invoice finalization checklist and approved distribution receipt log."
+      }
+    ],
+    "deliverable": "An invoice finalization checklist and approved distribution receipt log.",
+    "photo": "/service-catalog/invoice-finalization-and-distribution.jpg",
+    "alt": "A practical bottleneck being resolved",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for invoice Finalization & Distribution Support?",
+        "answer": "An invoice finalization checklist and approved distribution receipt log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-document-indexing": {
+    "title": "Billing Document Indexing and Coding Support for Law Firms",
+    "group": "prepare",
+    "existing": false,
+    "example": "One supporting receipt covers multiple matters. The assistant preserves the original and routes the allocation question before indexing the final copies.",
+    "intro": "This workflow starts with the time or expense record, matter reference and reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "What We Index",
+        "description": "invoices, prebills, time-entry backup, matter correspondence and e-billing submissions. Confirm the time or expense record, matter reference and reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "How Files Are Coded and Organized",
+        "description": "consistent naming, matter-level tagging, folder structure and retrieval-ready logs. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Retrieval and Quality Checks",
+        "description": "spot-check sampling, error flags and handoff notes for billing staff. Prepare the completed handoff and any unresolved items together. An indexed billing file with coding, source links and verified access roles."
+      }
+    ],
+    "deliverable": "An indexed billing file with coding, source links and verified access roles.",
+    "photo": "/service-catalog/legal-billing-document-indexing.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for billing Document Indexing and Coding Support for Law Firms?",
+        "answer": "An indexed billing file with coding, source links and verified access roles."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-compliance": {
+    "title": "Outside Counsel Billing Guideline Support",
+    "group": "submit",
+    "existing": false,
+    "example": "A client changes its time-entry guidance midmonth. The desk identifies affected entries and asks the firm to confirm applicability before editing drafts.",
+    "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "OCG Requirements Mapping",
+        "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "E-Bill Creation and Quality Check",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Rejection Reduction Process",
+        "description": "Prepare the completed handoff and any unresolved items together. A reference checklist for approved outside counsel guidelines with current version and reviewer notes."
+      }
+    ],
+    "deliverable": "A reference checklist for approved outside counsel guidelines with current version and reviewer notes.",
+    "photo": "/service-catalog/legal-billing-compliance.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outside Counsel Billing Guideline Support?",
+        "answer": "A reference checklist for approved outside counsel guidelines with current version and reviewer notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-audit-support": {
+    "title": "Prebill Audit and Fee Review Support for Law Firms",
+    "group": "control",
+    "existing": false,
+    "example": "A charge appears to exceed a client cap. The preparer records the difference and keeps fee adjustments with the authorized attorney.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "What a prebill audit covers (time entry accuracy, narrative clarity, guideline compliance, rate and fee checks)",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "How review-ready flags and correction notes are handed back to the billing attorney",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Turnaround, intake requirements and where attorney sign-off remains",
+        "description": "Prepare the completed handoff and any unresolved items together. A redacted prebill workpaper with sampled findings and fee-review handoffs."
+      }
+    ],
+    "deliverable": "A redacted prebill workpaper with sampled findings and fee-review handoffs.",
+    "photo": "/service-catalog/legal-billing-audit-support.jpg",
+    "alt": "One person reviewing a routine correction",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for prebill Audit and Fee Review Support for Law Firms?",
+        "answer": "A redacted prebill workpaper with sampled findings and fee-review handoffs."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "law-firm-bookkeeping-reconciliation": {
+    "title": "Operating-Book Updates and Reconciliation Workpapers",
+    "group": "control",
+    "existing": false,
+    "example": "A transfer is entered twice in a reconciliation period. The assistant links the two source lines and asks accounting to confirm which posting should change.",
+    "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "How Can My Law Firm Outsource Billing and Bookkeeping Support?",
+        "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Core scope remains billing, A/R administration",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Limited visibility",
+        "description": "Prepare the completed handoff and any unresolved items together. An operating-books reconciliation packet and owner-reviewed outstanding items."
+      }
+    ],
+    "deliverable": "An operating-books reconciliation packet and owner-reviewed outstanding items.",
+    "photo": "/service-catalog/law-firm-bookkeeping-reconciliation.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for operating-Book Updates and Reconciliation Workpapers?",
+        "answer": "An operating-books reconciliation packet and owner-reviewed outstanding items."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-billing-vendor-coordination-virtual-assistant": {
+    "title": "Legal Billing Vendor Coordination Support",
+    "group": "submit",
+    "existing": false,
+    "example": "A platform ticket is marked resolved but the law firm's submitter still sees the error. The coordinator requests a check with the vendor owner.",
+    "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "E-Billing Portal and Software Support Tracking",
+        "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Vendor Follow-Up and Issue Escalation Logging",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Billing Workflow Handoff Documentation",
+        "description": "Prepare the completed handoff and any unresolved items together. A vendor follow-up queue with approved support cases and completion evidence."
+      }
+    ],
+    "deliverable": "A vendor follow-up queue with approved support cases and completion evidence.",
+    "photo": "/service-catalog/legal-billing-vendor-coordination-virtual-assistant.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Billing Vendor Coordination Support?",
+        "answer": "A vendor follow-up queue with approved support cases and completion evidence."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-document-management": {
+    "title": "Legal Document Management Support",
+    "group": "prepare",
+    "existing": false,
+    "example": "An old report appears in a shared folder with broader access. The desk refers the access question to the firm's records owner and preserves the audit trail.",
+    "intro": "This workflow starts with the time or expense record, matter reference and reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Digital File Organization",
+        "description": "Confirm the time or expense record, matter reference and reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Document Naming and Records Management",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Correspondence Filing and Tracking",
+        "description": "Prepare the completed handoff and any unresolved items together. A controlled legal billing document library with version and permissions history."
+      }
+    ],
+    "deliverable": "A controlled legal billing document library with version and permissions history.",
+    "photo": "/service-catalog/legal-document-management.jpg",
+    "alt": "A check before sending something out",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Document Management Support?",
+        "answer": "A controlled legal billing document library with version and permissions history."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "ledes-invoice-conversion-services": {
+    "title": "Legal Invoice Conversion and Submission Support Service (Delegated LEDES Invoice Preparation)",
+    "group": "submit",
+    "existing": false,
+    "example": "A time-entry code is missing in a source export. The desk flags the affected row and keeps the file out of the submission queue until corrected.",
+    "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Mapping firm invoices to client e-billing requirements",
+        "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Formatting and uploading invoices to client portals",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Rejection handling and resubmission turnaround",
+        "description": "Prepare the completed handoff and any unresolved items together. A validated LEDES conversion log and authorized submission receipt."
+      }
+    ],
+    "deliverable": "A validated LEDES conversion log and authorized submission receipt.",
+    "photo": "/service-catalog/ledes-invoice-conversion-services.jpg",
+    "alt": "Finishing the last open item before leaving",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for legal Invoice Conversion and Submission Support Service (Delegated LEDES Invoice Preparation)?",
+        "answer": "A validated LEDES conversion log and authorized submission receipt."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "legal-invoice-narrative-review-services": {
+    "title": "Time Entry Narrative Review for Law Firm Billing",
+    "group": "prepare",
+    "existing": false,
+    "example": "A description includes unnecessary client-sensitive detail. The assistant flags it internally for the timekeeper to approve appropriate wording.",
+    "intro": "This workflow starts with the time or expense record, matter reference and reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Line-by-line review of time entry narratives against outside counsel guideline rules",
+        "description": "Confirm the time or expense record, matter reference and reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Flagging of vague, block-billed, or non-compliant entries before invoice submission",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Narrative revision recommendations returned to timekeepers for approval",
+        "description": "Prepare the completed handoff and any unresolved items together. A narrative review queue showing proposed edits and timekeeper approvals."
+      }
+    ],
+    "deliverable": "A narrative review queue showing proposed edits and timekeeper approvals.",
+    "photo": "/service-catalog/legal-invoice-narrative-review-services.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for time Entry Narrative Review for Law Firm Billing?",
+        "answer": "A narrative review queue showing proposed edits and timekeeper approvals."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "law-firm-billing-appeals-services": {
+    "title": "Law Firm Billing Review and Appeal Preparation",
+    "group": "collections",
+    "existing": false,
+    "example": "A payer adjusts several billed line items. The assistant gathers source evidence and the attorney decides whether and how to appeal.",
+    "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Outside counsel guideline interpretation applied to line-item invoice review",
+        "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Detailed itemized review identifying non-compliant charges, rate and staffing issues",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Written review findings report delivered per invoice or batch",
+        "description": "Prepare the completed handoff and any unresolved items together. A billing review packet with rejection grounds and appeal deadlines for counsel."
+      }
+    ],
+    "deliverable": "A billing review packet with rejection grounds and appeal deadlines for counsel.",
+    "photo": "/service-catalog/law-firm-billing-appeals-services.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for law Firm Billing Review and Appeal Preparation?",
+        "answer": "A billing review packet with rejection grounds and appeal deadlines for counsel."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "law-firm-collections-outsourcing": {
+    "title": "Law Firm Receivables Follow-Up Support",
+    "group": "collections",
+    "existing": false,
+    "example": "A client asks to negotiate a settlement during a reminder exchange. The desk logs the response and refers negotiation to the firm.",
+    "intro": "This workflow starts with the source balance, written communications and approved follow-up policy. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Intake of delinquent accounts and invoice documentation",
+        "description": "Confirm the source balance, written communications and approved follow-up policy before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Structured debtor outreach and recovery attempts",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Status reporting and remittance of recovered funds",
+        "description": "Prepare the completed handoff and any unresolved items together. A controlled legal invoice collections register with dispute flags and authorized next actions."
+      }
+    ],
+    "deliverable": "A controlled legal invoice collections register with dispute flags and authorized next actions.",
+    "photo": "/service-catalog/law-firm-collections-outsourcing.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for law Firm Receivables Follow-Up Support?",
+        "answer": "A controlled legal invoice collections register with dispute flags and authorized next actions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "law-firm-time-entry-outsourcing": {
+    "title": "Outsourced Law Firm Time Entry Cleanup and Narrative Review",
+    "group": "prepare",
+    "existing": false,
+    "example": "Two entries describe the same hearing with different times. The timekeeper verifies them before the billing record changes.",
+    "intro": "This workflow starts with the time or expense record, matter reference and reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Time entry narrative review against firm style and client guideline rules",
+        "description": "Confirm the time or expense record, matter reference and reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Block billing and vague description flagging for attorney sign-off",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Missing and unposted time follow-up lists by timekeeper",
+        "description": "Prepare the completed handoff and any unresolved items together. An approved time-entry cleanup worklist with original and corrected narrative references."
+      }
+    ],
+    "deliverable": "An approved time-entry cleanup worklist with original and corrected narrative references.",
+    "photo": "/service-catalog/law-firm-time-entry-outsourcing.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced Law Firm Time Entry Cleanup and Narrative Review?",
+        "answer": "An approved time-entry cleanup worklist with original and corrected narrative references."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  }
+}

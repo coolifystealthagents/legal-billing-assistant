@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedSlugs, serviceBriefs } from "../published-service-data";
 import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -8,9 +10,9 @@ import { serviceBySlug } from '@/lib/content';
 import { serviceDetails } from '@/lib/service-details';
 import { serviceImages } from '@/lib/editorial-assets';
 
-export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return [...site.services.map(({ slug }) => ({ slug })), ...publishedSlugs.map((slug) => ({ slug }))]; }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const { slug } = await params;
+  const { slug } = await params; const mapped = serviceBriefs[slug]; if (mapped) return {title:mapped.title, description:mapped.deliverable, alternates:{canonical:`https://legalbillingassistant.com/services/${slug}`}, openGraph:{title:mapped.title, description:mapped.deliverable, images:[{url:`https://legalbillingassistant.com${mapped.photo}`,alt:mapped.alt}]}};
   const service = serviceBySlug(slug);
   return service ? { title: service.name, description: service.short, alternates: { canonical: `/services/${slug}` } } : {};
 }
@@ -25,7 +27,7 @@ const relatedByService: Record<string, string[]> = {
 };
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params;
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <main id="main-content" tabIndex={-1}><NewPublishedService service={brief} /></main>;
   const service = serviceBySlug(slug);
   const detail = serviceDetails[slug];
   if (!service || !detail) notFound();
@@ -39,7 +41,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   ];
 
   return <main data-service-guide="" id="main-content" tabIndex={-1} className={`service-detail service-${detail.variant}`}>
-    <section className="page-opening service-opening"><div><p className="kicker">Legal billing service</p><h1>{service.name}</h1><p>{service.short} The role prepares a traceable operating record while attorneys and authorized firm leaders retain every professional, financial, and client decision.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Discuss this support lane</Link><a className="text-link" href="#scope">Review the full scope</a></div></div><figure className="editorial-hero-image service-hero-image"><Image src={image.src} alt={image.alt} fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure></section>
+    <section className="page-opening service-opening"><div><p className="kicker">Legal billing service</p><h1>{service.name}</h1><p>{service.short} The role prepares a traceable operating record while attorneys and authorized firm leaders retain every professional, financial, and client decision.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Discuss this support lane</Link><a className="text-link" href="#scope">Review the full scope</a></div></div><figure className="editorial-hero-image service-hero-image"><Image src={brief?.photo ?? image.src} alt={brief?.alt ?? image.alt} fill priority sizes="(max-width: 820px) 100vw, 50vw" /></figure></section>
       <ServiceExample slug={slug} />
 
     <section className="service-audience"><div><p className="kicker">Who this support is for</p><h2>A clear queue, a known source, and an available reviewer.</h2></div><div><p>{detail.audience}</p><h3>The operating problem</h3><p>{detail.problem}</p><p className="boundary-note"><strong>Authority stays visible:</strong> preparation may move forward under documented rules. Interpretation, approval, commitments, and exceptions return to the firm.</p></div></section>
@@ -61,5 +63,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <section className="section related-services"><div className="section-heading"><div><p className="kicker">Related legal billing services</p><h2>Connect adjacent lanes only when ownership stays clear.</h2></div><p>Each related lane keeps a separate source, completion standard, and reviewer even when the records move through the same billing cycle.</p></div>{related.map((item) => { const relatedImage = serviceImages[item.slug]; return <Link href={`/services/${item.slug}`} key={item.slug}><figure><Image src={relatedImage.src} alt={relatedImage.alt} fill sizes="(max-width: 820px) 100vw, 33vw" /></figure><div><h3>{item.name}</h3><p>{item.short}</p><span>Review this scope</span></div></Link>; })}</section>
 
     <section className="closing"><p className="kicker">Next action</p><h2>Turn this scope into a role brief.</h2><p>Bring one live workflow, its source records, common exceptions, and the person who approves the result.</p><Link className="button light" href="/contact-us">Plan a free consultation</Link></section>
-  </main>;
+
+      <MappedServiceBrief slug={slug} />
+</main>;
 }
