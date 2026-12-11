@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { PublishedServiceDirectory } from "./published-service-catalog";
 
 import { ServiceCatalog } from '@/components/ServiceCatalog';
@@ -40,7 +42,7 @@ export default function ServicesPage() {
         <Image src="/brand-studio/services.webp" alt="A clerk reviewing a paper billing folio" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 55vw" />
       </figure>
     </section>
-    <ServiceCatalog directory notes={Object.fromEntries(site.services.map(s => [s.slug, s.tasks.join(" · ")]))} />
+    <UnifiedServicesDirectory/>
 
     <section id="service-system" className="service-system section">
       <header><p className="kicker">How the support system works</p><h2>One visible path from source record to owner review.</h2><p>The operating model is intentionally conservative. It reduces search and reconstruction without asking support staff to interpret legal work, approve financial changes, or make client commitments.</p></header>
@@ -75,6 +77,6 @@ export default function ServicesPage() {
 
     <section className="closing"><p className="kicker">A controlled first step</p><h2>Define one lane before expanding the role.</h2><p>Bring the source records, current owner, common exceptions, and desired review output. The first conversation can turn them into a bounded starting brief.</p><Link className="button light" href="/contact-us">Plan a free consultation</Link></section>
 
-      <PublishedServiceDirectory />
+      <></>
 </main>;
 }

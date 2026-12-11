@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/legal-billing-capacity-management",
+        "title": "Billing Capacity Support for Small Law Firms",
+        "image": "/service-catalog/legal-billing-capacity-management.jpg"
+      },
+      {
+        "path": "/services/legal-billing-document-indexing",
+        "title": "Billing Document Indexing and Coding Support for Law Firms",
+        "image": "/service-catalog/legal-billing-document-indexing.jpg"
+      },
+      {
+        "path": "/services/billing-reporting-support",
+        "title": "Billing reporting support",
+        "image": "/service-catalog/billing-reporting-support.jpg"
+      },
+      {
+        "path": "/services/legal-billing-report-customization-services",
+        "title": "Custom Legal Billing Report Template Setup",
+        "image": "/service-catalog/legal-billing-report-customization-services.jpg"
+      },
+      {
+        "path": "/services/invoice-rejection-tracking",
+        "title": "E-Billing Rejection Tracking and Resubmission",
+        "image": "/service-catalog/invoice-rejection-tracking.jpg"
+      },
+      {
+        "path": "/services/e-billing-support",
+        "title": "E-billing support",
+        "image": "/service-catalog/e-billing-support.jpg"
+      },
+      {
+        "path": "/services/invoice-finalization-and-distribution",
+        "title": "Invoice Finalization & Distribution Support",
+        "image": "/service-catalog/invoice-finalization-and-distribution.jpg"
+      },
+      {
+        "path": "/services/invoice-follow-up",
+        "title": "Invoice follow up coordination",
+        "image": "/service-catalog/invoice-follow-up.jpg"
+      },
+      {
+        "path": "/services/law-firm-billing-appeals-services",
+        "title": "Law Firm Billing Review and Appeal Preparation",
+        "image": "/service-catalog/law-firm-billing-appeals-services.jpg"
+      },
+      {
+        "path": "/services/law-firm-collections-outsourcing",
+        "title": "Law Firm Receivables Follow-Up Support",
+        "image": "/service-catalog/law-firm-collections-outsourcing.jpg"
+      },
+      {
+        "path": "/services/legal-billing-compliance-audit-service",
+        "title": "Legal Billing Compliance Audit & Corrective Action Plan Support",
+        "image": "/service-catalog/legal-billing-compliance-audit-service.jpg"
+      },
+      {
+        "path": "/services/legal-billing-data-migration-service",
+        "title": "Legal Billing Data Migration Planning and Validation Support",
+        "image": "/service-catalog/legal-billing-data-migration-service.jpg"
+      },
+      {
+        "path": "/services/outsourced-legal-billing-data-reconciliation-services",
+        "title": "Legal Billing Data Reconciliation Support for Law Firms",
+        "image": "/service-catalog/outsourced-legal-billing-data-reconciliation-services.jpg"
+      },
+      {
+        "path": "/services/legal-billing-dispute-management-service",
+        "title": "Legal Billing Dispute Support: Case Logs & Correspondence Records",
+        "image": "/service-catalog/legal-billing-dispute-management-service.jpg"
+      },
+      {
+        "path": "/services/legal-billing-third-party-vendor-liaison",
+        "title": "Legal Billing Third-Party Vendor Liaison Support",
+        "image": "/service-catalog/legal-billing-third-party-vendor-liaison.jpg"
+      },
+      {
+        "path": "/services/legal-billing-vendor-coordination-virtual-assistant",
+        "title": "Legal Billing Vendor Coordination Support",
+        "image": "/service-catalog/legal-billing-vendor-coordination-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/legal-billing-budget-tracking",
+        "title": "Legal Budget Tracking and Billing Variance Support",
+        "image": "/service-catalog/legal-billing-budget-tracking.jpg"
+      },
+      {
+        "path": "/services/ledes-invoice-conversion-services",
+        "title": "Legal Invoice Conversion and Submission Support Service (Delegated LEDES Invoice Preparation)",
+        "image": "/service-catalog/ledes-invoice-conversion-services.jpg"
+      },
+      {
+        "path": "/services/legal-invoice-follow-up-virtual-assistant",
+        "title": "Legal Invoice Follow-Up Support for Past-Due Client Balances",
+        "image": "/service-catalog/legal-invoice-follow-up-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/legal-payment-tracking-virtual-assistant",
+        "title": "Legal Payment Tracking Virtual Assistant Support",
+        "image": "/service-catalog/legal-payment-tracking-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/law-firm-bookkeeping-reconciliation",
+        "title": "Operating-Book Updates and Reconciliation Workpapers",
+        "image": "/service-catalog/law-firm-bookkeeping-reconciliation.jpg"
+      },
+      {
+        "path": "/services/legal-billing-compliance",
+        "title": "Outside Counsel Billing Guideline Support",
+        "image": "/service-catalog/legal-billing-compliance.jpg"
+      },
+      {
+        "path": "/services/legal-billing-audit-support",
+        "title": "Prebill Audit and Fee Review Support for Law Firms",
+        "image": "/service-catalog/legal-billing-audit-support.jpg"
+      },
+      {
+        "path": "/services/prebill-preparation",
+        "title": "Prebill preparation",
+        "image": "/service-catalog/prebill-preparation.jpg"
+      },
+      {
+        "path": "/services/legal-invoice-narrative-review-services",
+        "title": "Time Entry Narrative Review for Law Firm Billing",
+        "image": "/service-catalog/legal-invoice-narrative-review-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/law-firm-time-entry-outsourcing",
+        "title": "Outsourced Law Firm Time Entry Cleanup and Narrative Review",
+        "image": "/service-catalog/law-firm-time-entry-outsourcing.jpg"
+      },
+      {
+        "path": "/services/time-entry-review-support",
+        "title": "Time entry review support",
+        "image": "/editorial/service-time-entry.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/legal-document-management",
+        "title": "Legal Document Management Support",
+        "image": "/service-catalog/legal-document-management.jpg"
+      },
+      {
+        "path": "/services/matter-record-upkeep",
+        "title": "Matter record upkeep",
+        "image": "/service-catalog/matter-record-upkeep.jpg"
+      }
+    ]
+  }
+]
