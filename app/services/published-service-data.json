@@ -111,9 +111,13 @@
     "title": "E-Billing Rejection Tracking and Resubmission",
     "group": "submit",
     "existing": false,
-    "example": "A portal reports an invalid timekeeper code. The desk checks the approved list and keeps the corrected invoice in review until authorized.",
+    "example": "A portal reports an invalid timekeeper code. The desk checks the approved list and keeps the corrected invoice in review until authorized. An invoice is rejected for a task code while a second entry from the same bill is questioned. Record both notices, distinguish administrative fixes from entries needing attorney review, and identify the approved resubmission owner. Track all attempts against the original invoice.",
     "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Group rejection reasons by next action",
+        "description": "Collect the billing portal notices, invoice register, applicable client instructions, and resubmission authority. Keep status and source evidence on the original invoice reference."
+      },
       {
         "title": "Rejection tracking",
         "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
@@ -140,6 +144,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What belongs in the rejection handoff?",
+        "answer": "The invoice and matter IDs, exact portal reason, supporting file, assigned reviewer, resubmission due date, and the latest accepted or pending status."
       }
     ]
   },
@@ -507,9 +515,13 @@
     "title": "Billing Capacity Support for Small Law Firms",
     "group": "control",
     "existing": false,
-    "example": "A partner absence coincides with a submission deadline. The desk identifies the authorized backup and flags the approval dependency.",
+    "example": "A partner absence coincides with a submission deadline. The desk identifies the authorized backup and flags the approval dependency. Several matters arrive together before close. Group drafts by verified cutoff and approval status, confirm which reviewer can unblock each item, and transfer only the authorized work to available billing staff. Log timing risks before deadlines pass.",
     "intro": "This workflow starts with the source record, agreed review scope and designated control approver. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Use a workload view with visible review dependencies",
+        "description": "Share the billing cycle dates, available staff capacity, matter ownership, and client-specific filing cutoffs. Show which work can proceed and which is waiting for attorney approval."
+      },
       {
         "title": "Time Entry and Prebill Backlog Review",
         "description": "Confirm the source record, agreed review scope and designated control approver before starting. Record gaps in the worklist with a named reviewer."
@@ -536,6 +548,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How does the team check that a handoff is ready?",
+        "answer": "Review the current matter queue, the documents and source IDs needed, deadlines, open issues, and the billing or attorney owner for each approval."
       }
     ]
   },
@@ -579,9 +595,13 @@
     "title": "Invoice Finalization & Distribution Support",
     "group": "submit",
     "existing": false,
-    "example": "The billing contact in the portal differs from the engagement file. The coordinator holds that delivery until the matter owner confirms the destination.",
+    "example": "The billing contact in the portal differs from the engagement file. The coordinator holds that delivery until the matter owner confirms the destination. A prebill is approved just as the client requests a corrected purchase reference. Preserve the signed-off version, verify the new reference in the approved system, and send the changed field for review. After approval, submit through the authorized channel and retain the receipt.",
     "intro": "This workflow starts with the approved invoice version, client portal rules and submission owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Review the invoice against the current client instructions",
+        "description": "Request the approved prebill, matter and client identifiers, billing guidelines, and submission method. Confirm which attorney or billing manager approves the recorded version before distribution."
+      },
       {
         "title": "Invoice Finalization Steps",
         "description": "Confirm the approved invoice version, client portal rules and submission owner before starting. Record gaps in the worklist with a named reviewer."
@@ -608,6 +628,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should the finalization record include?",
+        "answer": "Approved invoice version, matter reference, approval date, delivery channel, receipt or confirmation number, and any submission exception still open."
       }
     ]
   },
