@@ -373,6 +373,18 @@
       {
         "title": "Reconcile matter receipts and unapplied cash",
         "description": "Start with payment notices, authorized bank exports, and issued invoice records. Compare each receipt reference against the invoice and matter before marking the item reconciled."
+      },
+      {
+        "title": "Start the payment record from verified evidence",
+        "description": "Link the bank or portal receipt to the payer, receipt date, and transaction reference in the authorized billing system. Record the client and matter details shown on the remittance, along with each invoice reference. If the notice is incomplete, retain it as pending evidence and avoid treating the invoice as paid until accounting has matched it."
+      },
+      {
+        "title": "Show how each confirmed amount was allocated",
+        "description": "Compare the payment total with the open balances and any written allocation instructions. Separate amounts confirmed against individual invoices from unapplied amounts, partial payments, or discrepancies. Send the accounting reviewer a side-by-side record of the payment, outstanding invoice balances, and the reason for any hold."
+      },
+      {
+        "title": "Tie the posting status back to the aging report",
+        "description": "After the authorized reviewer posts or approves the allocation, record the posting reference and update the follow-up queue. Keep credit requests and disputed balances visible with their own review owners. This lets billing staff distinguish receipt evidence from a posted item before sending a statement or reminder."
       }
     ],
     "deliverable": "A legal payment register with invoice, remittance and posting status.",
@@ -392,8 +404,17 @@
       {
         "question": "When should an open item go back for review?",
         "answer": "For a partial payment without allocation instructions, keep the item open. Send the original records and the decision needed to the accounting reviewer, then record the resolution in the handoff."
+      },
+      {
+        "question": "What should go in the payment exception report?",
+        "answer": "Include the transaction date and reference, client and matter identifiers, invoice balance, amount received, amount still unapplied, and the reviewer who can resolve it. Keep details in the firm's approved billing system."
+      },
+      {
+        "question": "What if a client pays multiple invoices but the amounts don't add up?",
+        "answer": "Document the indicated invoices and the specific difference. Submit the proposed reconciliation to the authorized reviewer and hold any unsupported allocation until they confirm the treatment."
       }
-    ]
+    ],
+    "additionalExample": "A client submits one payment and lists an invoice number from a related matter in the remittance. The assistant matches the confirmed amount to the supported invoice, identifies the remaining balance as unresolved, and links the original correspondence for accounting. The reviewer confirms the allocation and records the posting reference before the collection status changes."
   },
   "outsourced-legal-billing-data-reconciliation-services": {
     "title": "Legal Billing Data Reconciliation Support for Law Firms",
