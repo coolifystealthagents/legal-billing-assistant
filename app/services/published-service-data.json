@@ -17,12 +17,16 @@
       {
         "title": "Prebill packet assembly for attorney approval",
         "description": "Prepare the completed handoff and any unresolved items together. A prebill packet indexed by matter, draft version and partner review status."
+      },
+      {
+        "title": "Show partners what changed in the prebill",
+        "description": "Start with current time and expense entries, matter guidelines, and correction requests. Compare the draft against source entries and log any change that needs approval."
       }
     ],
     "deliverable": "A prebill packet indexed by matter, draft version and partner review status.",
     "photo": "/service-catalog/prebill-preparation.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a reviewed prebill with source and change notes. A reviewer can identify pending approvals and distinguish edits from original entries.",
     "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -32,6 +36,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a time entry needing substantive edits or permission to bill, keep the item open. Send the original records and the decision needed to the assigned billing attorney, then record the resolution in the handoff."
       }
     ]
   },
@@ -53,12 +61,16 @@
       {
         "title": "Rejection Resolution and Resubmission",
         "description": "Prepare the completed handoff and any unresolved items together. An e-billing submission register with receipts, rejections and authorized resubmissions."
+      },
+      {
+        "title": "Keep portal submissions tied to accepted invoices",
+        "description": "Start with client billing guidelines, approved invoice versions, and portal access instructions. Review identifiers and attachments before routing approved files and recording portal receipts."
       }
     ],
     "deliverable": "An e-billing submission register with receipts, rejections and authorized resubmissions.",
     "photo": "/service-catalog/e-billing-support.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a submission log with receipts and correction status. Each portal event can be tied to the same approved invoice revision.",
     "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -68,6 +80,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a portal rejecting a field or required attachment, keep the item open. Send the original records and the decision needed to the authorized e-billing reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -89,12 +105,16 @@
       {
         "title": "New-Matter Checklist QA and Attorney Sign-Off Routing",
         "description": "Prepare the completed handoff and any unresolved items together. A matter-opening packet with approved billing arrangements and missing codes."
+      },
+      {
+        "title": "Reconcile matter details to the current approved record",
+        "description": "Start with the client and matter registry, owner list, and effective-date changes. Verify identifiers and responsible staff before preparing record updates."
       }
     ],
     "deliverable": "A matter-opening packet with approved billing arrangements and missing codes.",
     "photo": "/service-catalog/matter-record-upkeep.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a change register with source evidence and held items. The reviewer can verify each update without erasing prior matter history.",
     "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -104,6 +124,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a conflicting owner or closure status across systems, keep the item open. Send the original records and the decision needed to the firm's matter administration owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -169,12 +193,16 @@
       {
         "title": "Aging reporting and escalation notes",
         "description": "Prepare the completed handoff and any unresolved items together. A receivables follow-up list with dispute flags and approval history."
+      },
+      {
+        "title": "Verify payment and dispute status before contacting a client",
+        "description": "Start with issued invoices, account contact preferences, and current payments or credits. Check the billing record and log prior follow-ups before using approved reminder wording."
       }
     ],
     "deliverable": "A receivables follow-up list with dispute flags and approval history.",
     "photo": "/service-catalog/invoice-follow-up.jpg",
     "alt": "Receiving the first work item of a shift",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains an invoice activity register with response and due dates. Staff can see whether a follow-up is outstanding or already resolved.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -184,6 +212,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a dispute, payment evidence, or request to adjust a charge, keep the item open. Send the original records and the decision needed to the billing manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -205,12 +237,16 @@
       {
         "title": "Promised-Payment Tracking and Attorney Escalation Notes",
         "description": "Prepare the completed handoff and any unresolved items together. A dated past-due communication queue with approved templates and response notes."
+      },
+      {
+        "title": "Keep client replies with the original billing contact",
+        "description": "Start with issued invoices, authorized account contacts, and prior correspondence. Check for recent responses and payments before preparing the next approved reminder."
       }
     ],
     "deliverable": "A dated past-due communication queue with approved templates and response notes.",
     "photo": "/service-catalog/legal-invoice-follow-up-virtual-assistant.jpg",
     "alt": "Following up on one missing piece",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains an invoice follow-up list with most recent reply and next date. Each follow-up shows the current invoice status and previous communication.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -220,6 +256,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a client raising an issue that requires attorney or finance review, keep the item open. Send the original records and the decision needed to the billing lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -241,12 +281,16 @@
       {
         "title": "How Can My Law Firm Outsource Billing and Bookkeeping Support?",
         "description": "Prepare the completed handoff and any unresolved items together. A month-end legal billing report with matter totals and unresolved reconciling items."
+      },
+      {
+        "title": "Reconcile billing statuses before publishing the report",
+        "description": "Start with the authorized invoice and time exports, reporting period, and status definitions. Compare current events with the prior snapshot and note disputed or pending items separately."
       }
     ],
     "deliverable": "A month-end legal billing report with matter totals and unresolved reconciling items.",
     "photo": "/service-catalog/billing-reporting-support.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a period report with reconciled totals and exceptions. Each result can be reproduced using the recorded source and report cutoff.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -256,6 +300,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For reported invoice totals that do not match the billing ledger, keep the item open. Send the original records and the decision needed to the billing reporting lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -277,12 +325,16 @@
       {
         "title": "Resolution Tracking & Reporting",
         "description": "how open, escalated, and closed disputes are summarized for billing attorneys and finance leads. Prepare the completed handoff and any unresolved items together. A billing dispute case log with correspondence and matter evidence."
+      },
+      {
+        "title": "Record dispute history at the invoice-line level",
+        "description": "Start with the original charge, current statement, customer correspondence, and approved dispute workflow. Show the questioned wording or amount and save the relevant evidence in the case record."
       }
     ],
     "deliverable": "A billing dispute case log with correspondence and matter evidence.",
     "photo": "/service-catalog/legal-billing-dispute-management-service.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a matter-linked dispute file and next-review timeline. The owner can review the exact concern, prior replies, and unresolved decision.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -292,6 +344,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request requiring a write-down or a legal decision, keep the item open. Send the original records and the decision needed to the authorized billing decision-maker, then record the resolution in the handoff."
       }
     ]
   },
@@ -313,12 +369,16 @@
       {
         "title": "Payment Status Reporting for Attorney Review",
         "description": "Prepare the completed handoff and any unresolved items together. A legal payment register with invoice, remittance and posting status."
+      },
+      {
+        "title": "Reconcile matter receipts and unapplied cash",
+        "description": "Start with payment notices, authorized bank exports, and issued invoice records. Compare each receipt reference against the invoice and matter before marking the item reconciled."
       }
     ],
     "deliverable": "A legal payment register with invoice, remittance and posting status.",
     "photo": "/service-catalog/legal-payment-tracking-virtual-assistant.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a payment status register and unapplied allocations list. The reviewer can reproduce which receipts were applied and which remain open.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -328,6 +388,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a partial payment without allocation instructions, keep the item open. Send the original records and the decision needed to the accounting reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -349,12 +413,16 @@
       {
         "title": "Reconciliation exception reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A source reconciliation workbook with matter, time, cost and invoice differences."
+      },
+      {
+        "title": "Reconcile figures without losing the matter reference",
+        "description": "Start with the billing ledger, supporting exports, and the current exception process. Match invoices and allocations by matter and period and separate unresolved totals."
       }
     ],
     "deliverable": "A source reconciliation workbook with matter, time, cost and invoice differences.",
     "photo": "/service-catalog/outsourced-legal-billing-data-reconciliation-services.jpg",
     "alt": "Preparing the next day’s materials",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a matter-level reconciliation and open mismatch log. Every identified difference points to the corresponding records in both sources.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -364,6 +432,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a payment or approved credit recorded in only one source, keep the item open. Send the original records and the decision needed to the firm's accounting reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -385,12 +457,16 @@
       {
         "title": "Corrective Action Plan & Workflow Handoff",
         "description": "assigning fixes for prebill review, e-billing submission and matter record upkeep to the billing support team. Prepare the completed handoff and any unresolved items together. A billing audit evidence index and tracked corrective actions."
+      },
+      {
+        "title": "Apply a defined guideline version to each sample",
+        "description": "Start with approved client billing rules, invoice samples, and engagement references. Record exact source evidence for charges flagged during the sample review."
       }
     ],
     "deliverable": "A billing audit evidence index and tracked corrective actions.",
     "photo": "/service-catalog/legal-billing-compliance-audit-service.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a documented invoice review with source notes and open questions. The review can be reproduced using the same guideline version and invoice sample.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -400,6 +476,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a rule whose application to the line is unclear, keep the item open. Send the original records and the decision needed to the billing compliance owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -421,12 +501,16 @@
       {
         "title": "Review-Ready Status Updates for Attorneys and Billing Staff",
         "description": "Prepare the completed handoff and any unresolved items together. A third-party support tracker with portal case IDs and agreed next actions."
+      },
+      {
+        "title": "Preserve ownership across vendors and billing teams",
+        "description": "Start with authorized vendors, applicable service responsibilities, and open vendor tickets. Log the vendor's confirmed state and the next internal action in one shared record."
       }
     ],
     "deliverable": "A third-party support tracker with portal case IDs and agreed next actions.",
     "photo": "/service-catalog/legal-billing-third-party-vendor-liaison.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a vendor issue log with dates, owners, and held requests. Authorized staff can see what was asked and what the vendor confirmed.",
     "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -436,6 +520,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request for contract changes, new access, or matter information, keep the item open. Send the original records and the decision needed to the firm's vendor manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -457,12 +545,16 @@
       {
         "title": "Variance Flagging and Reporting Support",
         "description": "Prepare the completed handoff and any unresolved items together. A billing budget variance worksheet showing estimate sources and owner explanations."
+      },
+      {
+        "title": "Compare billed work to the accepted matter budget",
+        "description": "Start with the approved budget, staged bills, time records, and accounting periods. Separate issued amounts from drafts and identify which period carries the variance."
       }
     ],
     "deliverable": "A billing budget variance worksheet showing estimate sources and owner explanations.",
     "photo": "/service-catalog/legal-billing-budget-tracking.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a matter budget report and list of decisions pending. The owner can inspect actuals, pending charges, and open assumptions separately.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -472,6 +564,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a material variance with no authorized scope change, keep the item open. Send the original records and the decision needed to the matter or billing owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -493,12 +589,16 @@
       {
         "title": "Post-Migration Validation Reports and Discrepancy Resolution",
         "description": "Prepare the completed handoff and any unresolved items together. A billing data migration map with candidate, matter and transaction reconciliation."
+      },
+      {
+        "title": "Test billing mappings with matter-linked samples",
+        "description": "Start with the old and new billing records, approved mapping, and reconciliation requirements. Compare invoice status, date, and matter link across the two records before marking a sample accepted."
       }
     ],
     "deliverable": "A billing data migration map with candidate, matter and transaction reconciliation.",
     "photo": "/service-catalog/legal-billing-data-migration-service.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a migration validation pack with reconciliation totals and exceptions. The owner can trace any mismatch to both systems and the mapping involved.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -508,6 +608,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an invoice incorrectly mapped to a different client or matter, keep the item open. Send the original records and the decision needed to the billing systems owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -573,12 +677,16 @@
       {
         "title": "Template Formatting and Delivery Handoff",
         "description": "Prepare the completed handoff and any unresolved items together. A custom reporting template with source fields, definitions and a sample reconciliation."
+      },
+      {
+        "title": "Document the reporting rules by audience",
+        "description": "Start with the existing report, audience needs, and approved field definitions. Map requested fields to verified source records and record how totals are grouped."
       }
     ],
     "deliverable": "A custom reporting template with source fields, definitions and a sample reconciliation.",
     "photo": "/service-catalog/legal-billing-report-customization-services.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a defined report layout and calculation reference. The owner can confirm both delivery fields and the source of each measure.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -588,6 +696,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request for a view containing restricted matter information, keep the item open. Send the original records and the decision needed to the report owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -653,12 +765,16 @@
       {
         "title": "Retrieval and Quality Checks",
         "description": "spot-check sampling, error flags and handoff notes for billing staff. Prepare the completed handoff and any unresolved items together. An indexed billing file with coding, source links and verified access roles."
+      },
+      {
+        "title": "Find supporting files by client, matter, and billing period",
+        "description": "Start with the approved file hierarchy, matter list, and invoice identifiers. Index the supporting documents and tie each one to the relevant billing event."
       }
     ],
     "deliverable": "An indexed billing file with coding, source links and verified access roles.",
     "photo": "/service-catalog/legal-billing-document-indexing.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a source-linked document index and unresolved items list. The reviewer can find a support file using the exact invoice and matter record.",
     "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -668,6 +784,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an attachment with an unclear matter or sensitive access requirement, keep the item open. Send the original records and the decision needed to the billing records owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -689,12 +809,16 @@
       {
         "title": "Rejection Reduction Process",
         "description": "Prepare the completed handoff and any unresolved items together. A reference checklist for approved outside counsel guidelines with current version and reviewer notes."
+      },
+      {
+        "title": "Review invoice entries against applicable client instructions",
+        "description": "Start with the current engagement instructions, billing rules, and draft entries. Check supported codes and descriptions against the accepted rule version before routing an exception."
       }
     ],
     "deliverable": "A reference checklist for approved outside counsel guidelines with current version and reviewer notes.",
     "photo": "/service-catalog/legal-billing-compliance.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a reviewed invoice checklist with rule citations. The approver can see which entries need a policy or client decision.",
     "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -704,6 +828,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For unclear treatment of a task under the client's instructions, keep the item open. Send the original records and the decision needed to the billing compliance lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -725,12 +853,16 @@
       {
         "title": "Turnaround, intake requirements and where attorney sign-off remains",
         "description": "Prepare the completed handoff and any unresolved items together. A redacted prebill workpaper with sampled findings and fee-review handoffs."
+      },
+      {
+        "title": "Build an evidence index around the sampled bills",
+        "description": "Start with the accepted sample, client requirements, and approved evidence sources. Record relevant matter and invoice identifiers before requesting missing support."
       }
     ],
     "deliverable": "A redacted prebill workpaper with sampled findings and fee-review handoffs.",
     "photo": "/service-catalog/legal-billing-audit-support.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains an audit packet with sample references and status. Each claimed finding points to an available source and the applicable requirement.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -740,6 +872,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a document inaccessible to the audit team or outside the period, keep the item open. Send the original records and the decision needed to the authorized audit owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -761,12 +897,16 @@
       {
         "title": "Limited visibility",
         "description": "Prepare the completed handoff and any unresolved items together. An operating-books reconciliation packet and owner-reviewed outstanding items."
+      },
+      {
+        "title": "Keep client and operating transactions segregated",
+        "description": "Start with approved ledgers, statement periods, and the firm's evidence rules. Match transactions in the correct ledger and record references for unresolved items."
       }
     ],
     "deliverable": "An operating-books reconciliation packet and owner-reviewed outstanding items.",
     "photo": "/service-catalog/law-firm-bookkeeping-reconciliation.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a statement reconciliation and source-linked exception list. The reviewer can distinguish confirmed matches from items still under review.",
     "start": "Bring the source record, agreed review scope and designated control approver. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -776,6 +916,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source record, agreed review scope and designated control approver. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unclear account assignment or unexplained difference, keep the item open. Send the original records and the decision needed to the responsible accountant, then record the resolution in the handoff."
       }
     ]
   },
@@ -797,12 +941,16 @@
       {
         "title": "Billing Workflow Handoff Documentation",
         "description": "Prepare the completed handoff and any unresolved items together. A vendor follow-up queue with approved support cases and completion evidence."
+      },
+      {
+        "title": "Connect vendor updates to the correct matter",
+        "description": "Start with vendor invoices, matter records, and approved request templates. Check invoice reference and expected response dates before following up with the vendor."
       }
     ],
     "deliverable": "A vendor follow-up queue with approved support cases and completion evidence.",
     "photo": "/service-catalog/legal-billing-vendor-coordination-virtual-assistant.jpg",
     "alt": "Preparing the next day’s materials",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a vendor follow-up queue with matter and invoice references. Each item can be traced to the correct vendor, billing event, and reviewer.",
     "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -812,6 +960,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing matter approval or a revised supplier charge, keep the item open. Send the original records and the decision needed to the assigned billing or procurement owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -833,12 +985,16 @@
       {
         "title": "Correspondence Filing and Tracking",
         "description": "Prepare the completed handoff and any unresolved items together. A controlled legal billing document library with version and permissions history."
+      },
+      {
+        "title": "Keep matter documents versioned and access-controlled",
+        "description": "Start with approved filing locations, matter IDs, and retention instructions. Match documents to the matter and label current and superseded copies separately."
       }
     ],
     "deliverable": "A controlled legal billing document library with version and permissions history.",
     "photo": "/service-catalog/legal-document-management.jpg",
     "alt": "A check before sending something out",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a document inventory and exception queue. Authorized users can identify the current copy and its recorded source.",
     "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -848,6 +1004,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an access restriction or ambiguous approval status, keep the item open. Send the original records and the decision needed to the matter records custodian, then record the resolution in the handoff."
       }
     ]
   },
@@ -869,12 +1029,16 @@
       {
         "title": "Rejection handling and resubmission turnaround",
         "description": "Prepare the completed handoff and any unresolved items together. A validated LEDES conversion log and authorized submission receipt."
+      },
+      {
+        "title": "Validate conversion against the source invoice",
+        "description": "Start with the source invoice, requested LEDES format, and client-field requirements. Reconcile converted lines to approved amounts and note fields added from verified data."
       }
     ],
     "deliverable": "A validated LEDES conversion log and authorized submission receipt.",
     "photo": "/service-catalog/ledes-invoice-conversion-services.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a validated conversion file and unresolved field log. The reviewer can tie converted totals, matter IDs, and codes back to the approved source.",
     "start": "Bring the approved invoice version, client portal rules and submission owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -884,6 +1048,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved invoice version, client portal rules and submission owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a conversion error or a field missing from the original invoice, keep the item open. Send the original records and the decision needed to the e-billing owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -905,12 +1073,16 @@
       {
         "title": "Narrative revision recommendations returned to timekeepers for approval",
         "description": "Prepare the completed handoff and any unresolved items together. A narrative review queue showing proposed edits and timekeeper approvals."
+      },
+      {
+        "title": "Route narrative exceptions without rewriting attorney judgment",
+        "description": "Start with approved client language rules, draft narratives, and matter access constraints. Flag entries for vague wording or inconsistent format and cite the relevant guideline."
       }
     ],
     "deliverable": "A narrative review queue showing proposed edits and timekeeper approvals.",
     "photo": "/service-catalog/legal-invoice-narrative-review-services.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a narrative review list with flagged entries and sources. The reviewer can approve the wording after seeing the approved rule and original entry.",
     "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -920,6 +1092,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an edit that affects privileged facts or changes the description materially, keep the item open. Send the original records and the decision needed to the attorney or authorized billing reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -941,12 +1117,16 @@
       {
         "title": "Written review findings report delivered per invoice or batch",
         "description": "Prepare the completed handoff and any unresolved items together. A billing review packet with rejection grounds and appeal deadlines for counsel."
+      },
+      {
+        "title": "Assemble the appeal evidence beside the original rejection",
+        "description": "Start with the rejection notice, invoice, client guidelines, and billing approval history. Break down contested lines and attach the evidence for each proposed response."
       }
     ],
     "deliverable": "A billing review packet with rejection grounds and appeal deadlines for counsel.",
     "photo": "/service-catalog/law-firm-billing-appeals-services.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains an appeal packet with line references and submission deadline. The authorized reviewer can verify which evidence supports each proposed position.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -956,6 +1136,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an issue requiring authority to contest an adjustment, keep the item open. Send the original records and the decision needed to the responsible attorney or billing approver, then record the resolution in the handoff."
       }
     ]
   },
@@ -977,12 +1161,16 @@
       {
         "title": "Status reporting and remittance of recovered funds",
         "description": "Prepare the completed handoff and any unresolved items together. A controlled legal invoice collections register with dispute flags and authorized next actions."
+      },
+      {
+        "title": "Separate collection reminders from disputed amounts",
+        "description": "Start with the authorized aging report, last contact history, and outreach rules. Validate the open balance and flag disputed lines before preparing the approved communication."
       }
     ],
     "deliverable": "A controlled legal invoice collections register with dispute flags and authorized next actions.",
     "photo": "/service-catalog/law-firm-collections-outsourcing.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a collections worklist and dated client contact log. A reminder is linked to the verified amount and escalations have named decision owners.",
     "start": "Bring the source balance, written communications and approved follow-up policy. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -992,6 +1180,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the source balance, written communications and approved follow-up policy. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a client request for a settlement or billing concession, keep the item open. Send the original records and the decision needed to the responsible attorney or finance owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1013,12 +1205,16 @@
       {
         "title": "Missing and unposted time follow-up lists by timekeeper",
         "description": "Prepare the completed handoff and any unresolved items together. An approved time-entry cleanup worklist with original and corrected narrative references."
+      },
+      {
+        "title": "Prepare time entries from authorized source records",
+        "description": "Start with the approved entry template, matter codes, and documented time activity. Record the relevant date, matter, and source for entries prepared for attorney review."
       }
     ],
     "deliverable": "An approved time-entry cleanup worklist with original and corrected narrative references.",
     "photo": "/service-catalog/law-firm-time-entry-outsourcing.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems.",
+    "owner": "The firm's authorized billing and accounting owners approve fees, adjustments, payouts and filings. Counsel retains legal judgment and privileged material stays in approved systems. The review packet contains a staged time-entry register with open questions. No entry is treated as final before the authorized timekeeper accepts it.",
     "start": "Bring the time or expense record, matter reference and reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1028,6 +1224,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the time or expense record, matter reference and reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing time amount, code, or attorney confirmation, keep the item open. Send the original records and the decision needed to the timekeeper or partner reviewer, then record the resolution in the handoff."
       }
     ]
   }

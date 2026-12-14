@@ -1,0 +1,9 @@
+{
+  "time-entry-review-support": {
+    "heading": "Connect each flagged entry to its review owner",
+    "setup": "Start with approved client codes, time submission, and active matter details. Check matter, date, and code and group similar issues in one reviewer queue.",
+    "review": "The review packet contains an issue register with original entry and status. The final reviewer can return a correction without losing the source entry.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a phrase or billing classification that needs attorney input, keep the item open. Send the original records and the decision needed to the billing reviewer or attorney, then record the resolution in the handoff."
+  }
+}
