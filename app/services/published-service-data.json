@@ -173,7 +173,26 @@
         "question": "What belongs in the rejection handoff?",
         "answer": "The invoice and matter IDs, exact portal reason, supporting file, assigned reviewer, resubmission due date, and the latest accepted or pending status."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams that need to clear a portal rejection queue without sending duplicate invoices. Start with one portal and an identified resubmission approver.",
+      "inputs": [
+        "Portal rejection event with invoice ID, timestamp, and error code",
+        "Original submission file and client rule effective for that billing cycle"
+      ],
+      "checks": [
+        "Match the error to a specific line or file field and attach the original submission receipt.",
+        "Record the approval, replacement submission receipt, and resulting portal status as separate events."
+      ],
+      "scenario": {
+        "title": "A portal lists an invalid matter code after an upload",
+        "text": "Compare the code with the authorized matter cross-reference and preserve the rejected file. Give the reviewer the line reference and proposed correction. Check the portal after an approved retry and keep the entry open if a new error appears."
+      },
+      "related": [
+        "e-billing-support",
+        "ledes-invoice-conversion-services"
+      ]
+    }
   },
   "invoice-follow-up": {
     "title": "Invoice Follow-Up and Receivables Support for Law Firms",
@@ -261,7 +280,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a client raising an issue that requires attorney or finance review, keep the item open. Send the original records and the decision needed to the billing lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing coordinators managing recurring reminders on already-issued invoices. Agree on the permitted outreach schedule, channels, and hold reasons before the first batch.",
+      "inputs": [
+        "Aging report dated as of the outreach cutoff and current invoice balances",
+        "Approved reminder templates, recipient list, and dispute holds"
+      ],
+      "checks": [
+        "Refresh the balance and check recent replies before selecting a reminder.",
+        "Record the template version and response state with the next permitted contact date."
+      ],
+      "scenario": {
+        "title": "A past-due reminder is queued just as the client asks for a copy",
+        "text": "Log the incoming request and check the authorized recipient before preparing the approved response. Keep the reminder on hold while billing confirms the delivery record. Return the revised next-action date with the conversation reference."
+      },
+      "related": [
+        "invoice-follow-up",
+        "legal-payment-tracking-virtual-assistant"
+      ]
+    }
   },
   "billing-reporting-support": {
     "title": "Billing Reporting and Month-End Packet Support",
@@ -349,7 +387,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request requiring a write-down or a legal decision, keep the item open. Send the original records and the decision needed to the authorized billing decision-maker, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams that need one factual record for each challenged charge before an authorized reviewer answers the client. Scope the intake to active disputes with a known matter owner.",
+      "inputs": [
+        "Original invoice and written objection, including the challenged lines",
+        "Approved correspondence history and matter-level handling instructions"
+      ],
+      "checks": [
+        "Reconcile the disputed amount to the cited lines and mark any amount still in question.",
+        "Keep client allegations, verified records, and approved responses distinct in the case log."
+      ],
+      "scenario": {
+        "title": "A client challenges a cost billed on a multi-matter statement",
+        "text": "Identify the invoice line and link the source expense record in the firm's approved system. Record the receipt date and suspend routine follow-up on the disputed amount under policy. Send the reviewer the open question, due date, and correspondence references."
+      },
+      "related": [
+        "law-firm-billing-appeals-services",
+        "invoice-follow-up"
+      ]
+    }
   },
   "legal-payment-tracking-virtual-assistant": {
     "title": "Legal Payment Tracking Virtual Assistant Support",
@@ -414,7 +471,26 @@
         "answer": "Document the indicated invoices and the specific difference. Submit the proposed reconciliation to the authorized reviewer and hold any unsupported allocation until they confirm the treatment."
       }
     ],
-    "additionalExample": "A client submits one payment and lists an invoice number from a related matter in the remittance. The assistant matches the confirmed amount to the supported invoice, identifies the remaining balance as unresolved, and links the original correspondence for accounting. The reviewer confirms the allocation and records the posting reference before the collection status changes."
+    "additionalExample": "A client submits one payment and lists an invoice number from a related matter in the remittance. The assistant matches the confirmed amount to the supported invoice, identifies the remaining balance as unresolved, and links the original correspondence for accounting. The reviewer confirms the allocation and records the posting reference before the collection status changes.",
+    "guide": {
+      "audience": "Receivables teams managing payments that may arrive through several permitted channels. Use a dated ledger view and an accounting reviewer who can resolve unmatched receipts.",
+      "inputs": [
+        "Bank, processor, or portal receipt with reference and settlement status",
+        "Billing ledger by matter and approved allocation instructions"
+      ],
+      "checks": [
+        "Check for a previously recorded processor reference before adding an item to the register.",
+        "Reconcile the register to the dated posting report and show refunds or reversals separately."
+      ],
+      "scenario": {
+        "title": "A processor sends a notice before settlement appears",
+        "text": "Log the processor reference and amount as pending. When the settlement file arrives, link its record and route the item to accounting if the amount or reference differs. Keep the invoice status tied to authorized posting evidence so reminder decisions use the correct balance."
+      },
+      "related": [
+        "invoice-follow-up",
+        "law-firm-bookkeeping-reconciliation"
+      ]
+    }
   },
   "outsourced-legal-billing-data-reconciliation-services": {
     "title": "Legal Billing Data Reconciliation Support for Law Firms",
@@ -458,7 +534,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a payment or approved credit recorded in only one source, keep the item open. Send the original records and the decision needed to the firm's accounting reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams comparing exports that were produced by different systems or at different times. Start with one cycle and a documented set of matching keys.",
+      "inputs": [
+        "Dated exports with matter IDs, time or expense references, and signed-off invoice totals",
+        "Approved crosswalk and reconciliation tolerance for the review"
+      ],
+      "checks": [
+        "Check the reporting cutoff and whether both exports include approved adjustments.",
+        "Document missing records, duplicate keys, and amount differences as distinct exception types."
+      ],
+      "scenario": {
+        "title": "An export includes a credit absent from the invoice report",
+        "text": "Confirm when each report was generated and trace the credit to its source reference. Show the variance before and after the cutoff adjustment as separate views. Ask the billing owner to confirm the treatment and record their decision beside the comparison."
+      },
+      "related": [
+        "billing-reporting-support",
+        "legal-billing-data-migration-service"
+      ]
+    }
   },
   "legal-billing-compliance-audit-service": {
     "title": "Legal Billing Compliance Audit & Corrective Action Plan Support",
@@ -502,7 +597,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a rule whose application to the line is unclear, keep the item open. Send the original records and the decision needed to the billing compliance owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Firm billing leaders assembling evidence for a defined sample against written controls. Have the responsible reviewer agree on the sample period and evidence standard before collection.",
+      "inputs": [
+        "Approved audit scope, control checklist, and sample selection",
+        "Invoice records, applicable rule versions, and prior corrective-action log"
+      ],
+      "checks": [
+        "Tie each observation to the control tested and an evidence reference the reviewer can reopen.",
+        "Record a corrective action as complete after the owner supplies and accepts retest evidence."
+      ],
+      "scenario": {
+        "title": "The sample contains two invoices missing approval evidence",
+        "text": "Record the missing evidence separately for each invoice and identify the applicable checkpoint. Ask the control owner to confirm whether the evidence is missing from the file or the step was skipped. Keep the action assigned and track the accepted remediation and retest dates."
+      },
+      "related": [
+        "legal-billing-compliance",
+        "legal-billing-audit-support"
+      ]
+    }
   },
   "legal-billing-third-party-vendor-liaison": {
     "title": "Legal Billing Third-Party Vendor Liaison Support",
@@ -546,7 +660,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request for contract changes, new access, or matter information, keep the item open. Send the original records and the decision needed to the firm's vendor manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing administrators coordinating cases with an external platform. Identify which vendor channel and contacts are authorized before sending a case update.",
+      "inputs": [
+        "Internal issue record, vendor support case ID, and permitted contact route",
+        "Portal status evidence and approved wording or attachments"
+      ],
+      "checks": [
+        "Keep the latest vendor reply and next checkpoint visible in the internal record.",
+        "Confirm permission before sharing matter references or attachments outside the firm."
+      ],
+      "scenario": {
+        "title": "A portal outage leaves invoices in a pending status",
+        "text": "Open or update the approved support case with timestamps and redacted error details. Keep pending batches in the internal queue until portal status can be verified. Hand back the case ID, vendor response, and affected invoice references so the billing owner can decide when to retry."
+      },
+      "related": [
+        "legal-billing-vendor-coordination-virtual-assistant",
+        "e-billing-support"
+      ]
+    }
   },
   "legal-billing-budget-tracking": {
     "title": "Legal Budget Tracking and Billing Variance Support",
@@ -590,7 +723,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a material variance with no authorized scope change, keep the item open. Send the original records and the decision needed to the matter or billing owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Matter and billing teams that need to compare approved budgets with current billing activity. Name the owner who confirms budget versions and reporting treatment.",
+      "inputs": [
+        "Approved budget version with dates, phases, and approved amendments",
+        "Dated billed and unbilled activity exports with phase or task mappings"
+      ],
+      "checks": [
+        "Label amounts as billed, unbilled, or forecast according to the approved reporting definitions.",
+        "Record mapping gaps and prior-period adjustments beside the variance so they can be reproduced."
+      ],
+      "scenario": {
+        "title": "A phase crosses its planned amount after an amendment",
+        "text": "Confirm when the amendment took effect and compare the activity against the applicable versions. Show the timing difference in the worksheet and ask the matter owner to explain the remainder. Keep the accepted explanation with the versioned report."
+      },
+      "related": [
+        "billing-reporting-support",
+        "legal-billing-report-customization-services"
+      ]
+    }
   },
   "legal-billing-data-migration-service": {
     "title": "Legal Billing Data Migration Planning and Validation Support",
@@ -634,7 +786,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an invoice incorrectly mapped to a different client or matter, keep the item open. Send the original records and the decision needed to the billing systems owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams preparing a dry run or validating a sample after a systems move. Assign an owner for field mapping, migration exceptions, and acceptance before requesting exports.",
+      "inputs": [
+        "Approved source and target schemas with the field mapping version",
+        "Redacted test export, control totals, and migration acceptance criteria"
+      ],
+      "checks": [
+        "Track source IDs beside target IDs so merged or rejected items remain traceable.",
+        "Compare counts and totals by agreed record type and flag any value transformed outside the mapping."
+      ],
+      "scenario": {
+        "title": "A test import creates duplicate records for closed matters",
+        "text": "Group the rows by source ID and capture the rule that generated the duplicate targets. Flag linked invoices or time records that could be affected. Return the failed sample and proposed mapping question to the migration owner before another load proceeds."
+      },
+      "related": [
+        "outsourced-legal-billing-data-reconciliation-services",
+        "matter-record-upkeep"
+      ]
+    }
   },
   "legal-billing-capacity-management": {
     "title": "Billing Capacity Support for Small Law Firms",
@@ -678,7 +849,26 @@
         "question": "How does the team check that a handoff is ready?",
         "answer": "Review the current matter queue, the documents and source IDs needed, deadlines, open issues, and the billing or attorney owner for each approval."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Small firms balancing billing deadlines with limited reviewer coverage. Establish who can review each queue and which existing rules govern priority.",
+      "inputs": [
+        "Current billing calendar and queue with due dates, blockers, and reviewer assignments",
+        "Approved coverage plan for absences and priority exceptions"
+      ],
+      "checks": [
+        "Separate items waiting on firm approval from work that is ready for preparation.",
+        "Show uncovered deadlines and the reviewer who can accept a reassignment."
+      ],
+      "scenario": {
+        "title": "Several prebills need approval during a reviewer absence",
+        "text": "Group the due items by deadline and capture any client-specific restriction on who may review them. Put unassigned items in the coverage exceptions list and route it to the billing lead. Record the approved coverage before changing ownership in the work queue."
+      },
+      "related": [
+        "prebill-preparation",
+        "billing-reporting-support"
+      ]
+    }
   },
   "legal-billing-report-customization-services": {
     "title": "Custom Legal Billing Report Template Setup",
@@ -722,7 +912,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request for a view containing restricted matter information, keep the item open. Send the original records and the decision needed to the report owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing and finance teams defining a repeatable report for one audience. Agree on the questions the report needs to answer and the system or export that supplies each field.",
+      "inputs": [
+        "An accepted prior report or sample layout with the intended review audience",
+        "Data dictionary, date filters, and an authoritative comparison report"
+      ],
+      "checks": [
+        "Document the formulas and filters that affect totals, especially treatment of credits.",
+        "Reconcile a test run to the approved comparison and flag any remaining mismatch before sign-off."
+      ],
+      "scenario": {
+        "title": "A proposed aging view groups disputed invoices with collectible balances",
+        "text": "Prepare a draft showing dispute status alongside aging and document exactly how both fields are derived. Compare the totals to the ledger export and identify rows lacking status. Give the approver a reconciled sample and capture the definition they accept."
+      },
+      "related": [
+        "billing-reporting-support",
+        "legal-billing-budget-tracking"
+      ]
+    }
   },
   "invoice-finalization-and-distribution": {
     "title": "Invoice Finalization & Distribution Support",
@@ -766,7 +975,26 @@
         "question": "What should the finalization record include?",
         "answer": "Approved invoice version, matter reference, approval date, delivery channel, receipt or confirmation number, and any submission exception still open."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams checking approved drafts before delivery. Define the release approver, approved delivery channel, and evidence required when a channel reports a failure.",
+      "inputs": [
+        "Approved invoice version, release authorization, and verified distribution list",
+        "Client delivery instructions, billing identifiers, and required supporting files"
+      ],
+      "checks": [
+        "Match the invoice version and attachments to the release approval before packaging.",
+        "Keep the successful receipt or failed delivery status next to the issued invoice."
+      ],
+      "scenario": {
+        "title": "An approved PDF fails to reach the listed billing contact",
+        "text": "Record the bounce reason alongside the approved version and recipient reference. Check for an authorized alternate route before preparing a retry. After the billing owner confirms the route, log the attempt and preserve a clear record of which copy was delivered."
+      },
+      "related": [
+        "prebill-preparation",
+        "e-billing-support"
+      ]
+    }
   },
   "legal-billing-document-indexing": {
     "title": "Billing Document Indexing and Coding Support for Law Firms",
@@ -810,7 +1038,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an attachment with an unclear matter or sensitive access requirement, keep the item open. Send the original records and the decision needed to the billing records owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams organizing supporting records for fast review within approved repositories. Define the index fields and the role allowed to access each class of document.",
+      "inputs": [
+        "Matter roster and approved naming, coding, and filing conventions",
+        "Source record locations and document-level access rules"
+      ],
+      "checks": [
+        "Check identifiers against the matter roster before indexing a file.",
+        "Verify that the link resolves for the approved reviewer and note any blocked record without broadening access."
+      ],
+      "scenario": {
+        "title": "A receipt lists a project nickname instead of a matter identifier",
+        "text": "Record the document as awaiting classification and attach its source reference. Ask the matter owner to confirm the correct identifier before moving or tagging it. Once approved, verify the index points to the authoritative copy and preserve the original filing history."
+      },
+      "related": [
+        "legal-document-management",
+        "matter-record-upkeep"
+      ]
+    }
   },
   "legal-billing-compliance": {
     "title": "Outside Counsel Billing Guideline Support",
@@ -854,7 +1101,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For unclear treatment of a task under the client's instructions, keep the item open. Send the original records and the decision needed to the billing compliance lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams working against a specific client's approved outside counsel guidelines. Begin with the current version, applicable matters, and a reviewer for ambiguous instructions.",
+      "inputs": [
+        "Current approved guidelines and any written client exceptions",
+        "Matter roster with effective dates and a representative invoice or prebill"
+      ],
+      "checks": [
+        "Show the effective rule version next to each check and record any approved exception.",
+        "Flag missing guideline coverage or unclear wording for the firm's reviewer before release."
+      ],
+      "scenario": {
+        "title": "A client changes its attachment rules during a billing cycle",
+        "text": "Record the effective date and identify which matters and invoice periods are affected. Compare the draft packet against the confirmed version and send any overlap question to the owner. Store the approved treatment with the checklist for later review."
+      },
+      "related": [
+        "e-billing-support",
+        "legal-billing-compliance-audit-service"
+      ]
+    }
   },
   "legal-billing-audit-support": {
     "title": "Prebill Audit and Fee Review Support for Law Firms",
@@ -898,7 +1164,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a document inaccessible to the audit team or outside the period, keep the item open. Send the original records and the decision needed to the authorized audit owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Firm billing owners reviewing a defined sample of prebills or fee items. Agree on the fee sources, sample method, and what evidence the reviewer expects at handoff.",
+      "inputs": [
+        "Dated prebill sample with source time and expense records",
+        "Approved rate schedules, written exceptions, and review instructions"
+      ],
+      "checks": [
+        "Recalculate the sampled line from the documented hours and applicable rate.",
+        "Mark questions about fee treatment separately from transcription or arithmetic differences."
+      ],
+      "scenario": {
+        "title": "A sampled prebill shows a new rate before its effective date",
+        "text": "Capture the service date, rate shown, and version of the approved schedule. Calculate the variance on the workpaper and send the evidence to the fee reviewer. Keep the source line intact while the authorized reviewer resolves the rate treatment."
+      },
+      "related": [
+        "prebill-preparation",
+        "time-entry-review-support"
+      ]
+    }
   },
   "law-firm-bookkeeping-reconciliation": {
     "title": "Operating-Book Updates and Reconciliation Workpapers",
@@ -942,7 +1227,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unclear account assignment or unexplained difference, keep the item open. Send the original records and the decision needed to the responsible accountant, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Accounting teams reconciling the firm's operating books at an agreed cutoff. Confirm which operating accounts and exports are within scope and name the accounting reviewer.",
+      "inputs": [
+        "Operating account statements and dated general-ledger export",
+        "Prior reconciliation and approved treatment for outstanding entries"
+      ],
+      "checks": [
+        "Trace each matched line to the statement activity and supporting ledger entry.",
+        "Mark unresolved reconciling items with their age, source reference, and review owner."
+      ],
+      "scenario": {
+        "title": "A deposit appears in the ledger before the bank close",
+        "text": "Capture the ledger posting date and bank settlement evidence and show the timing difference in the workpaper. Leave the item open until it appears in a later statement or accounting confirms another treatment. Preserve the date and basis of the review decision."
+      },
+      "related": [
+        "legal-payment-tracking-virtual-assistant",
+        "outsourced-legal-billing-data-reconciliation-services"
+      ]
+    }
   },
   "legal-billing-vendor-coordination-virtual-assistant": {
     "title": "Legal Billing Vendor Coordination Support",
@@ -986,7 +1290,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a missing matter approval or a revised supplier charge, keep the item open. Send the original records and the decision needed to the assigned billing or procurement owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams maintaining internal ownership for vendor dependencies across recurring work. Begin with the active case queue and a known firm owner for each vendor update.",
+      "inputs": [
+        "Vendor case list, approved contacts, and owner assignment rules",
+        "Internal billing queue references, promised checkpoints, and response history"
+      ],
+      "checks": [
+        "Update the next checkpoint when a vendor changes the expected response or requests information.",
+        "Close a case after the internal owner verifies that the affected work can proceed."
+      ],
+      "scenario": {
+        "title": "A vendor closes a ticket while the billing queue still shows a hold",
+        "text": "Compare the vendor resolution note with the affected queue record and capture the remaining dependency. Ask the internal owner to verify the original error condition. Reopen the vendor case through the approved channel if the owner confirms the problem persists."
+      },
+      "related": [
+        "legal-billing-third-party-vendor-liaison",
+        "invoice-rejection-tracking"
+      ]
+    }
   },
   "legal-document-management": {
     "title": "Legal Document Management Support",
@@ -1030,7 +1353,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an access restriction or ambiguous approval status, keep the item open. Send the original records and the decision needed to the matter records custodian, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Teams standardizing where legal billing records and supporting documents are stored. Start with one matter group and establish permissions and ownership before organizing the library.",
+      "inputs": [
+        "Firm-approved repository map, file naming rules, and access roles",
+        "Current version list, record-owner assignments, and approved retention instructions"
+      ],
+      "checks": [
+        "Identify the authoritative version using the approved metadata and source record.",
+        "Record each unresolved access conflict for the repository owner without sharing restricted files."
+      ],
+      "scenario": {
+        "title": "Two approved-looking copies of a billing packet are stored separately",
+        "text": "Compare version history and approval references in the authorized repository. Mark the conflict in the library inventory and ask the owner to confirm the authoritative copy. Once confirmed, align the index and record the authorization for any movement or archiving."
+      },
+      "related": [
+        "legal-billing-document-indexing",
+        "matter-record-upkeep"
+      ]
+    }
   },
   "ledes-invoice-conversion-services": {
     "title": "Legal Invoice Conversion and Submission Support Service (Delegated LEDES Invoice Preparation)",
@@ -1074,7 +1416,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a conversion error or a field missing from the original invoice, keep the item open. Send the original records and the decision needed to the e-billing owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "E-billing teams preparing files for a specific client portal after internal approval. Confirm the required format, matter identifiers, and submission roles for the intended recipient.",
+      "inputs": [
+        "Approved invoice export, requested LEDES specification, and current client field rules",
+        "Approved code and matter mappings with a prior accepted test or validation result"
+      ],
+      "checks": [
+        "Compare converted line counts and totals to the signed-off invoice before sending the file for approval.",
+        "Keep file validation and portal acceptance as separately dated statuses."
+      ],
+      "scenario": {
+        "title": "A converted file passes validation but the portal rejects its matter ID",
+        "text": "Preserve the file and receipt and compare the portal error with the client-approved matter mapping. Prepare a corrected test file from the unchanged approved invoice after the owner confirms the mapping. Save the new validation results and the authorized submission receipt together."
+      },
+      "related": [
+        "e-billing-support",
+        "invoice-rejection-tracking"
+      ]
+    }
   },
   "legal-invoice-narrative-review-services": {
     "title": "Time Entry Narrative Review for Law Firm Billing",
@@ -1118,7 +1479,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an edit that affects privileged facts or changes the description materially, keep the item open. Send the original records and the decision needed to the attorney or authorized billing reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams reviewing wording before a prebill is released. Begin with a dated batch, a client-approved wording checklist, and the timekeepers who can accept proposed revisions.",
+      "inputs": [
+        "Original time entries with matter, date, timekeeper, and task references",
+        "Approved client narrative rules and the firm's review permissions"
+      ],
+      "checks": [
+        "Keep the original wording accessible beside proposed edits and their rationale.",
+        "Route questions that would change the meaning or accuracy of an entry to the timekeeper."
+      ],
+      "scenario": {
+        "title": "An entry combines separate activities into a single opaque description",
+        "text": "Flag the client rule and identify which part of the source needs clarification. Prepare a review note that asks the timekeeper to confirm the actual work recorded. Carry the entry as pending until approved wording is available and attach the owner's decision to the prebill queue."
+      },
+      "related": [
+        "time-entry-review-support",
+        "law-firm-time-entry-outsourcing"
+      ]
+    }
   },
   "law-firm-billing-appeals-services": {
     "title": "Law Firm Billing Review and Appeal Preparation",
@@ -1162,7 +1542,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an issue requiring authority to contest an adjustment, keep the item open. Send the original records and the decision needed to the responsible attorney or billing approver, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams preparing the record for an authorized attorney to review a deduction or appeal option. Confirm the deadline source and who owns the decision to proceed.",
+      "inputs": [
+        "Deduction or rejection notice and the original submitted invoice",
+        "Client portal instructions, decision dates, and authorized correspondence history"
+      ],
+      "checks": [
+        "Trace each challenged amount to the invoice line, deduction reason, and available evidence.",
+        "Record the source of the reply deadline and leave an explicit owner for all unresolved decisions."
+      ],
+      "scenario": {
+        "title": "A deduction notice separates two adjustments on the same invoice",
+        "text": "Build a side-by-side schedule showing the adjustment codes, amounts, and available references. Record the portal deadline and ask counsel or the billing authority which items they plan to review. Keep draft notes internal and attach the eventual disposition to the billing record."
+      },
+      "related": [
+        "legal-billing-dispute-management-service",
+        "invoice-rejection-tracking"
+      ]
+    }
   },
   "law-firm-collections-outsourcing": {
     "title": "Law Firm Receivables Follow-Up Support",
@@ -1206,7 +1605,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a client request for a settlement or billing concession, keep the item open. Send the original records and the decision needed to the responsible attorney or finance owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Law firms organizing arrears queues under written outreach and approval rules. Establish dispute, payment-plan, and restricted-contact holds with the authorized reviewer before starting.",
+      "inputs": [
+        "Open receivables aging, recent posting events, and current client contact records",
+        "Approved outreach rules, dispute holds, and authorized escalation owners"
+      ],
+      "checks": [
+        "Check recent payments, active holds, and contact permission when refreshing the queue.",
+        "Keep any proposed payment terms, credits, or escalation pending until the firm approves them."
+      ],
+      "scenario": {
+        "title": "A client requests installments while disputing one charge",
+        "text": "Record the request and the challenged line alongside the invoice balance. Hold follow-up as required by the firm's instructions and send the request to the authorized reviewer. Record the approved response and next check date without modifying terms on the assistant's authority."
+      },
+      "related": [
+        "invoice-follow-up",
+        "legal-billing-dispute-management-service"
+      ]
+    }
   },
   "law-firm-time-entry-outsourcing": {
     "title": "Outsourced Law Firm Time Entry Cleanup and Narrative Review",
@@ -1250,6 +1668,25 @@
         "question": "When should an open item go back for review?",
         "answer": "For a missing time amount, code, or attorney confirmation, keep the item open. Send the original records and the decision needed to the timekeeper or partner reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "Billing teams assembling a cleanup worklist before prebill review. Confirm which edits may be proposed, how original entries are retained, and who approves each correction.",
+      "inputs": [
+        "Original time entry export and approval routing by timekeeper or matter",
+        "Current coding and narrative requirements with version or effective date"
+      ],
+      "checks": [
+        "Check that each proposed update has the original entry reference and a clear reason.",
+        "Track unapproved corrections separately from entries cleared for prebill review."
+      ],
+      "scenario": {
+        "title": "A batch contains similar entries on two matters",
+        "text": "Use the source IDs and matter assignments to identify the possible duplicate without changing the records. Ask the timekeeper to confirm which work belongs to each matter. Preserve the authorized corrections and mark any unanswered entries for the prebill reviewer."
+      },
+      "related": [
+        "time-entry-review-support",
+        "prebill-preparation"
+      ]
+    }
   }
 }

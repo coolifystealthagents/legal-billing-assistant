@@ -7,6 +7,13 @@ export type ServiceBrief = {
   workflow: { title: string; description: string }[];
   example: string;
   additionalExample?: string;
+  guide?: {
+    audience: string;
+    inputs: string[];
+    checks: string[];
+    scenario: { title: string; text: string };
+    related: string[];
+  };
   deliverable: string;
   owner: string;
   photo: string;
