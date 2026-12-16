@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/ledes-billing.before.md",
+  "before_sha256": "6f6280fa4fd986fd40a6b1fc1de7d6480f940d52144f7191e21730ae01502b95",
+  "audit_path": "publishing/humanizer/ledes-billing.audit.md",
+  "final_sha256": "97857d63b235289b51d052ef9d4d1f52f773bc0256205b178663e97383e1a74f",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "LEDES Billing",
+    "Introduction to LEDES Billing Format",
+    "Importance of LEDES in AMLAW 200 Firms",
+    "Comparison of LEDES Billing Software",
+    "Benefits of Standardized Billing Formats",
+    "Challenges and Solutions in Implementing LEDES",
+    "Future Outlook for LEDES Billing in Legal Industry",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
