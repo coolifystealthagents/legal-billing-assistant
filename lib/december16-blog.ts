@@ -50,7 +50,7 @@ export const december16BlogPosts: BlogPost[] = [
           "First, pick the right format. The LOC says firms should use the format their client asks for. Client rules come first, before any software default.",
           "Old formats can cause trouble. The LOC no longer supports LEDES 2000, for one. Check the version a client wants and make sure your software sends it.",
           "Bad data causes most failed files. A missing field, a wrong rate, or a broken line can stop one. Add a check step before sending a file.",
-          "Some firms need help for that check step. Our [billing reporting support](https://legalbillingassistant.com/services/billing-reporting-support) service helps teams plan the handoff, check the file, and name who checks errors. Your firm still owns the final bill and the client call.",
+          "Some firms need help for that check step. Our [billing reporting support](/services/billing-reporting-support) service helps teams plan the handoff, check the file, and name who checks errors. Your firm still owns the final bill and the client call.",
         ],
       },
       {
@@ -103,8 +103,8 @@ export const december16BlogPosts: BlogPost[] = [
       href: '/contact-us',
       label: 'Plan a free consultation',
     },
-    internalService: 'https://legalbillingassistant.com/services/billing-reporting-support',
-    internalSibling: 'https://legalbillingassistant.com/services/billing-reporting-support',
+    internalService: '/services/billing-reporting-support',
+    internalSibling: '/services/billing-reporting-support',
     source: { label: "LEDES Oversight Committee home", url: "https://ledes.org/" },
   },
 ];

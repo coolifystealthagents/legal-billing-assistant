@@ -11,13 +11,17 @@ export function generateStaticParams() { return [...october13Blog, ...october12B
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params; const latest = october13Blog.find((post) => post.slug === slug); if (latest) return { title: latest.title, description: latest.description, alternates: { canonical: `/blog/${latest.slug}` } };
   const fresh = october12Blog.find((post) => post.slug === slug); if (fresh) return { title: fresh.title, description: `${fresh.focus} organized as a reviewable legal billing workflow.`, alternates: { canonical: `/blog/${fresh.slug}` } };
-  const post = blogBySlug(slug); return post ? { title: post.title, description: post.description, alternates: { canonical: `/blog/${post.slug}` } } : {};
+  const post = blogBySlug(slug); return post ? {
+    title: post.title,
+    description: post.description,
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: post.thumbnail ? { title: post.title, description: post.description, images: [{ url: post.thumbnail, width: 1200, height: 630, alt: post.title }] } : undefined,
+  } : {};
 }
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const latest = october13Blog.find((post) => post.slug === slug); if (latest) return <October13BlogArticle post={latest} />;
   const fresh = october12Blog.find((post) => post.slug === slug); if (fresh) return <October12BlogArticle post={fresh} />;
   const post = blogBySlug(slug); if (!post) notFound();
-  const sections = [...post.sections, { heading: 'Common questions answered', paragraphs: post.faq.map((item) => `${item.q} ${item.a}`) }];
-  const related = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 3).map((item) => ({ title: item.title, href: `/blog/${item.slug}`, summary: item.description, thumbnail: item.thumbnail }));
-  return <ArticleShell kind="Blog" title={post.title} summary={post.description} category={post.category} date={post.publishedAt} readTime={post.readTime} sections={sections} sources={[post.source]} related={related} thumbnail={post.thumbnail} />;
+  const related = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 3).map((item) => ({ title: item.title, href: `/blog/${item.slug}` }));
+  return <ArticleShell kind="Blog" title={post.title} summary={post.description} category={post.category} date={post.publishedAt} readTime={post.readTime} sections={post.sections} faq={post.faq} faqHeading={post.faqHeading} references={post.references} banners={post.banners} sidebarSupport={post.sidebarSupport} related={related} thumbnail={post.thumbnail} />;
 }

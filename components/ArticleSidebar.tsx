@@ -4,8 +4,11 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 export type TocItem = { id: string; label: string };
+export type SidebarSupport = { title: string; body: string; href: string; label: string };
 
-export function ArticleSidebar({ items, meta, relatedHref, relatedLabel }: { items: TocItem[]; meta: string[]; relatedHref: string; relatedLabel: string }) {
+export function ArticleSidebar({ items, relatedHref, relatedLabel, support }: {
+  items: TocItem[]; relatedHref: string; relatedLabel: string; support?: SidebarSupport;
+}) {
   const [active, setActive] = useState(items[0]?.id || '');
   useEffect(() => {
     const nodes = items.map((item) => document.getElementById(item.id)).filter(Boolean) as HTMLElement[];
@@ -22,13 +25,22 @@ export function ArticleSidebar({ items, meta, relatedHref, relatedLabel }: { ite
     {items.map((item) => <a key={item.id} href={`#${item.id}`} aria-current={active === item.id ? 'location' : undefined}>{item.label}</a>)}
   </nav>;
 
+  const care = support || {
+    title: 'Apply the guidance',
+    body: 'Use the evidence to define a support boundary. Qualified firm owners retain interpretation, approval, and professional judgment.',
+    href: relatedHref,
+    label: relatedLabel,
+  };
+
   return <>
-    <details className="article-toc-mobile"><summary>Table of contents</summary></details>
-    <div className="article-toc-mobile-panel">{toc}</div>
+    <details className="article-toc-mobile"><summary>Table of contents</summary><div className="article-toc-mobile-panel">{toc}</div></details>
     <aside className="article-sidebar" aria-label="Article guide">
       <div className="sidebar-toc-panel">{toc}</div>
-      <section className="sidebar-meta"><h2>Article details</h2><ul>{meta.map((item) => <li key={item}>{item}</li>)}</ul></section>
-      <section className="sidebar-support"><h2>Apply the guidance</h2><p>Use the evidence to define a support boundary. Qualified firm owners retain interpretation, approval, and professional judgment.</p><Link href={relatedHref}>{relatedLabel}</Link></section>
+      <section className="sidebar-support">
+        <h2>{care.title}</h2>
+        <p>{care.body}</p>
+        <Link className="sidebar-cta" href={care.href}>{care.label}</Link>
+      </section>
     </aside>
   </>;
 }
