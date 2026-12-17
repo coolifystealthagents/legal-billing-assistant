@@ -1,3 +1,4 @@
+import { december17BlogPosts } from './december17-blog';
 import { december16BlogPosts } from './december16-blog';
 import editorial from './archive-editorial.json';
 import { site } from './site';
@@ -42,6 +43,7 @@ import { october27BlogBatch, october27ResearchBatch } from './october27Batch';
 import { october25BlogBatch, october25ResearchBatch } from './october25Batch';
 
 const allBlogPosts: BlogPost[] = [
+  ...december17BlogPosts,
   ...december16BlogPosts,
   ...november17BlogPosts,
   ...november18BlogPosts,
