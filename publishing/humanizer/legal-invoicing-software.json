@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/legal-invoicing-software.before.md",
+  "before_sha256": "48d5552fa08451708b7a39cfb18c9918be43c9596d00961b004ddd7fc4663279",
+  "audit_path": "publishing/humanizer/legal-invoicing-software.audit.md",
+  "final_sha256": "e96eb137092fa61dd675b2fe4cc74d0a15020f66e5d2ec0f88127e19eea7443e",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Legal Invoicing Software",
+    "Introduction to Legal Invoicing Software",
+    "Key Features of Legal Invoicing Tools",
+    "Benefits of Using Legal Invoicing Software in Law Firms",
+    "Comparison of Popular Legal Invoicing Software Options",
+    "Implementation Tips for Law Firms",
+    "Common Challenges and How to Overcome Them",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
