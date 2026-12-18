@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/ledes-billing-format.before.md",
+  "before_sha256": "279ed1a47c663e3a2fc3fb4a592b3954fe2ead35d948aa303ae049d187e500eb",
+  "audit_path": "publishing/humanizer/ledes-billing-format.audit.md",
+  "final_sha256": "5479933fbd85f0a75e697d371f68a6480d5f617ca51255bd68d5c1ed42ab2e28",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "LEDES Billing Format",
+    "What is the LEDES Billing Format?",
+    "History and Evolution of LEDES",
+    "Benefits of Using LEDES for Legal E-Billing",
+    "Types of LEDES Formats and Their Use Cases",
+    "How to Implement LEDES in Your Law Firm",
+    "Common Issues and Best Practices",
+    "Frequently Asked Questions About LEDES Format",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
