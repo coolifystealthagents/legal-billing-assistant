@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/legal-practice-billing-software.before.md",
+  "before_sha256": "b077a28b03bffc4365145a21446c3ba0db3d4fc8a114ac2215f972b11d7ad72a",
+  "audit_path": "publishing/humanizer/legal-practice-billing-software.audit.md",
+  "final_sha256": "a6dcddba15f45f3c3b02071cbc340436a3d59549af9cbf66db1c6b9f99076e65",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Legal Practice Billing Software",
+    "Overview of Legal Practice Billing Software",
+    "Key Features to Look For",
+    "User Reviews and Ratings Summary",
+    "Integration with Practice Management Tools",
+    "Cost Considerations and Licensing Models",
+    "Tips for Selecting the Right Software",
+    "Frequently Asked Questions About Legal Practice Billing Software",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
