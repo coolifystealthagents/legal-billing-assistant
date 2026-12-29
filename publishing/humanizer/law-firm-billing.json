@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/law-firm-billing.before.md",
+  "before_sha256": "c5d7dd502fa466637670a68307b4688d0e431c1a0e17118b64276548c5403fc5",
+  "audit_path": "publishing/humanizer/law-firm-billing.audit.md",
+  "final_sha256": "e75ed745dd18fc9eea6eb36fa9e66b5144b4180d9bdb33ebf43455653b6291ac",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Law Firm Billing",
+    "Introduction to Law Firm Billing",
+    "Key Components of Legal Billing",
+    "Common Challenges in Law Firm Billing",
+    "Tools and Software for Efficient Billing",
+    "Best Practices to Streamline Billing Workflows",
+    "Conclusion and Future Trends",
+    "Frequently Asked Questions About Law Firm Billing",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
