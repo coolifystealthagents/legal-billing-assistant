@@ -1,0 +1,126 @@
+import type { BlogPost } from './types';
+export const december30BlogPosts: BlogPost[] = [
+  {
+    slug: 'ledes-billing-software',
+    title: "LEDES Billing Software",
+    description: "Explore the advantages of dedicated LEDES billing software, reasons to avoid generic tools like QuickBooks, and guidance for law firms.",
+    category: 'Legal billing',
+    publishedAt: '2026-12-30',
+    readTime: '6 min read',
+    thumbnail: '/thumbnails/december-30/legalbillingassistant-ledes-billing-software-2026-12-30.webp',
+    sections: [
+      {
+        heading: "Introduction to LEDES Billing Software",
+        paragraphs: [
+          "LEDES billing software helps law firms turn time and costs into a bill in a set form. It sits between the firm's billing tool and the invoice a client gets. It checks codes, dates, and sums before the bill goes out.",
+          "LEDES stands for Legal Electronic Data Exchange Standard. The LEDES® Oversight Committee is a nonprofit group of legal industry representatives. It writes and looks after these open rules.",
+          "Firms use the standard to send legal bills to client billing systems. The client's system can then read each line without typing it in again. That saves time and cuts errors on both sides.",
+        ],
+      },
+      {
+        heading: "Why QuickBooks May Not Be Suitable for LEDES",
+        paragraphs: [
+          "QuickBooks is a common tool for small firm books. It tracks the money that comes in and goes out. It can also send its own bills by email or link.",
+          "QuickBooks does not make a LEDES file by itself. Its bills use a normal page view, not a strict data file with set fields. A firm must move the data into another tool or build the file by hand.",
+          "Hand work adds risk to billing accuracy. One missed field or bad date can make the client's system turn the whole file down.",
+          "Normal book tools are also not made to hold the task and activity codes a client asks for. A legal bill needs more than a total and a due date.",
+        ],
+      },
+      {
+        heading: "Features to Expect in Dedicated LEDES Software",
+        paragraphs: [
+          "A good LEDES tool does two big jobs. It stores time and costs in a clean form. Then it builds the file the client asks for.",
+          "Codes are a big part of the job. UTBMS codes sort each line by task, the action taken, and the cost type. The client decides how fine those codes must be.",
+          "| Feature | What it should do |\n| --- | --- |\n| Form support | Export the exact LEDES form the client asks for. The LOC lists 98B, 98BI, 2000, and XML 2.0, 2.1, and 2.2. |\n| Code sets | Hold the UTBMS task, activity, and cost codes each client asks for. |\n| Client rules | Keep each client's own rules for fields, rates, and dates. |\n| Checks before send | Catch blank fields, bad dates, and math slips before the file goes out. |\n| Edit trail | Show who changed a line, a sum, or a code, and when. |\n| ID map | Tie the right matter ID and timekeeper ID to each line. |\n| Status log | Track bills that were sent, held, paid, or sent back. |",
+          "These features help protect billing accuracy. They also cut the rework that comes when a client sends a bill back.",
+        ],
+      },
+      {
+        heading: "Benefits of Using Specialized LEDES Billing Solutions",
+        paragraphs: [
+          "The first gain is fewer bills sent back. A client's system checks each file when it lands. A clean file moves to review, while a bad one goes back with notes.",
+          "The next gain is cleaner legal invoicing. Each line shows the work type and the person who did it. Clients can see what they pay for and ask fewer questions.",
+          "Staff time is a third gain. A clerk no longer copies sums into a second sheet.",
+          "The tool builds the file from the same data that made the bill. That frees time for client calls or past-due bills.",
+          "A fourth gain is a clear record of edits. The tool keeps a log of changes and sends. That helps when a client asks why a line moved.",
+          "Some firms hand this work to a trained team. Our [billing and reporting support](https://legalbillingassistant.com/services/billing-reporting-support) can set up the flow and run the monthly handoff. Your firm keeps the final say on each bill.",
+        ],
+      },
+      {
+        heading: "Case Studies or Examples of Effective LEDES Software Use",
+        paragraphs: [
+          "These examples are made up to show the flow. They are not real firm results.",
+          "Example 1: A small trial firm. Five lawyers bill one big client each month. The client asks for a LEDES 1998B file with task codes.",
+          "The tool maps each time note to a code and checks the sums. The firm sends a clean file and drops its old by-hand sheet.",
+          "Example 2: A firm with many client rules. A firm works for three insurers. Each one wants its own form and code set.",
+          "The tool saves each client's setup and applies it on export. Staff no longer need to keep small rule changes in their heads.",
+          "Example 3: A team that finds errors late. A firm used to learn of a bad line when a client sent the bill back.",
+          "Now the tool flags a blank matter ID before send. The team fixes the line, runs the check, and sends a clean file.",
+        ],
+      },
+      {
+        heading: "Tips for Selecting and Implementing LEDES Software",
+        paragraphs: [
+          "Start with a list of client needs. Ask each client for its bill rules and the LEDES form it wants. The list you build will guide your demos.",
+          "Test the tool on your own data. Ask each vendor to make a file from one past bill.",
+          "Check the file against the client's rules and a known good file. Do not trust a sales demo alone.",
+          "Roll out with one client first. Pick one client and one bill month.",
+          "Run the new tool next to your old way for that month. Check that both paths give the same sums.",
+          "Name one owner for client rules. That person updates the setup when a client sends new rules. Train the bill team to read error notes and fix a line.",
+          "Ask how the tool links to your time and books tools. Ask what support comes with your plan and how rule changes are handled. Review your error log after a few months and fix the weak spots.",
+          "If your team is stretched, our [billing and reporting support](https://legalbillingassistant.com/services/billing-reporting-support) can manage the setup and the monthly file handoff for you. We run the checks while your firm keeps the final call.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Can LEDES software link to my books?", a: "Many tools pull time and cost data from common legal and bookkeeping tools. Check that your tool is on the vendor's list, and ask for a test file with your own data." },
+      { q: "Does QuickBooks make LEDES files?", a: "QuickBooks can track your books and send its own bills. It has no built-in LEDES export, so you need a second tool or a bridge to make the file." },
+      { q: "Which LEDES form should my firm send?", a: "Send the form your client asks for. LEDES 1998B is the most used form in the US." },
+      { q: "Will the tool fix a vague time note?", a: "A person still has to write a clear line. The tool can only flag a bad date or missing code." },
+      { q: "Can I email a LEDES file to my client?", a: "Some clients take files by email, and many want them on an e-billing site. Ask each client how it wants the file sent." },
+      { q: "Is this tool only for big firms?", a: "A small firm may need it for one strict client. The right fit depends on your client list and bill count." },
+      { q: "Does the tool replace my billing tool?", a: "Some tools do both time tracking and LEDES files. Others link to your current billing tool." },
+    ],
+    faqHeading: "Frequently Asked Questions About LEDES Software Compatibility",
+    references: [
+      { label: "LEDES Oversight Committee", url: "https://ledes.org/" },
+      { label: "LEDES 98B format", url: "https://ledes.org/ledes-98b-format/" },
+      { label: "Which LEDES format to use", url: "https://ledes.org/xml-format-differences/" },
+      { label: "UTBMS code standards", url: "https://utbms.com/" },
+      { label: "TimeSolv LEDES billing guide", url: "https://www.timesolv.com/resources/blog/ledes-billing-guide-for-lawyers/" },
+      { label: "Billing and reporting support", url: "https://legalbillingassistant.com/services/billing-reporting-support" },
+    ],
+    banners: [
+      {
+        eyebrow: "A cleaner LEDES file starts here",
+        heading: "Make every client file easy to check.",
+        body: "Start with clean time data and the exact form each client asks for. We can help you check the handoff before bills go out.",
+        ctaLabel: "Discuss your workflow",
+        href: "/contact-us",
+      },
+      {
+        eyebrow: "Check the monthly handoff",
+        heading: "Clean LEDES files need a steady review step.",
+        body: "A support team can check codes, dates, and sums while your firm keeps the final call on each file.",
+        ctaLabel: "Plan a free consultation",
+        href: "/contact-us",
+      },
+      {
+        eyebrow: "Next step",
+        heading: "Test one past bill on your own data this week.",
+        body: "Start with one client's rules and one bill month. We can help shape the support role around your process.",
+        ctaLabel: "Plan a free consultation",
+        href: "/contact-us",
+      },
+    ],
+    sidebarSupport: {
+      title: "Need a hand with LEDES billing files?",
+      body: "Start with one clean file check and a clear review step. We can map the support role around your process.",
+      href: '/contact-us',
+      label: "Plan a free consultation",
+    },
+    internalService: 'https://legalbillingassistant.com/services/billing-reporting-support',
+    internalSibling: 'https://legalbillingassistant.com/services/billing-reporting-support',
+    source: { label: "LEDES Oversight Committee", url: "https://ledes.org/" },
+  },
+];
