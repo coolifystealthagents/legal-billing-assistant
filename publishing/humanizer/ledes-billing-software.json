@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/ledes-billing-software.before.md",
+  "before_sha256": "e3cd1d88b420b5af0ded9e2e5e132af74d8fef9586c9a95d8d3807813eb2e0de",
+  "audit_path": "publishing/humanizer/ledes-billing-software.audit.md",
+  "final_sha256": "75b6a849647df49c646f5fb5af54af25ed4f81a8b2ab12d6d6b9f8cf6158a7af",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "LEDES Billing Software",
+    "Introduction to LEDES Billing Software",
+    "Why QuickBooks May Not Be Suitable for LEDES",
+    "Features to Expect in Dedicated LEDES Software",
+    "Benefits of Using Specialized LEDES Billing Solutions",
+    "Case Studies or Examples of Effective LEDES Software Use",
+    "Tips for Selecting and Implementing LEDES Software",
+    "Frequently Asked Questions About LEDES Software Compatibility",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
